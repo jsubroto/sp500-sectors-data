@@ -1,15 +1,15 @@
 {
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-21",
   "sectors": [
     {
       "sector": "Information Technology",
-      "total_percent": "35.73",
+      "total_percent": "35.71",
       "companies": [
         {
           "rank": 1,
           "name": "Apple Inc.",
           "ticker": "AAPL",
-          "weight": "7.80",
+          "weight": "7.85",
           "sector": "Information Technology",
           "industry": "Technology Hardware, Storage & Peripherals"
         },
@@ -17,7 +17,7 @@
           "rank": 2,
           "name": "Nvidia",
           "ticker": "NVDA",
-          "weight": "5.41",
+          "weight": "5.38",
           "sector": "Information Technology",
           "industry": "Semiconductors"
         },
@@ -25,7 +25,7 @@
           "rank": 3,
           "name": "Microsoft",
           "ticker": "MSFT",
-          "weight": "5.34",
+          "weight": "5.38",
           "sector": "Information Technology",
           "industry": "Systems Software"
         },
@@ -33,7 +33,7 @@
           "rank": 5,
           "name": "Broadcom",
           "ticker": "AVGO",
-          "weight": "2.96",
+          "weight": "3.01",
           "sector": "Information Technology",
           "industry": "Semiconductors"
         },
@@ -41,7 +41,7 @@
           "rank": 12,
           "name": "Micron Technology",
           "ticker": "MU",
-          "weight": "1.45",
+          "weight": "1.43",
           "sector": "Information Technology",
           "industry": "Semiconductors"
         },
@@ -49,7 +49,7 @@
           "rank": 13,
           "name": "Advanced Micro Devices",
           "ticker": "AMD",
-          "weight": "1.34",
+          "weight": "1.31",
           "sector": "Information Technology",
           "industry": "Semiconductors"
         },
@@ -70,10 +70,10 @@
           "industry": "Application Software"
         },
         {
-          "rank": 25,
+          "rank": 24,
           "name": "Palo Alto Networks",
           "ticker": "PANW",
-          "weight": "0.63",
+          "weight": "0.64",
           "sector": "Information Technology",
           "industry": "Systems Software"
         },
@@ -86,20 +86,12 @@
           "industry": "Semiconductors"
         },
         {
-          "rank": 35,
+          "rank": 36,
           "name": "Texas Instruments",
           "ticker": "TXN",
-          "weight": "0.44",
+          "weight": "0.43",
           "sector": "Information Technology",
           "industry": "Semiconductors"
-        },
-        {
-          "rank": 38,
-          "name": "CrowdStrike",
-          "ticker": "CRWD",
-          "weight": "0.42",
-          "sector": "Information Technology",
-          "industry": "Systems Software"
         },
         {
           "rank": 39,
@@ -110,23 +102,23 @@
           "industry": "IT Consulting & Other Services"
         },
         {
-          "rank": 41,
+          "rank": 40,
+          "name": "CrowdStrike",
+          "ticker": "CRWD",
+          "weight": "0.42",
+          "sector": "Information Technology",
+          "industry": "Systems Software"
+        },
+        {
+          "rank": 43,
           "name": "Applied Materials",
           "ticker": "AMAT",
-          "weight": "0.41",
+          "weight": "0.40",
           "sector": "Information Technology",
           "industry": "Semiconductor Materials & Equipment"
         },
         {
           "rank": 44,
-          "name": "Lam Research",
-          "ticker": "LRCX",
-          "weight": "0.39",
-          "sector": "Information Technology",
-          "industry": "Semiconductor Materials & Equipment"
-        },
-        {
-          "rank": 46,
           "name": "Arista Networks",
           "ticker": "ANET",
           "weight": "0.38",
@@ -134,7 +126,15 @@
           "industry": "Communications Equipment"
         },
         {
-          "rank": 47,
+          "rank": 45,
+          "name": "Lam Research",
+          "ticker": "LRCX",
+          "weight": "0.38",
+          "sector": "Information Technology",
+          "industry": "Semiconductor Materials & Equipment"
+        },
+        {
+          "rank": 46,
           "name": "Oracle Corporation",
           "ticker": "ORCL",
           "weight": "0.38",
@@ -143,14 +143,6 @@
         },
         {
           "rank": 55,
-          "name": "KLA Corporation",
-          "ticker": "KLAC",
-          "weight": "0.32",
-          "sector": "Information Technology",
-          "industry": "Semiconductor Materials & Equipment"
-        },
-        {
-          "rank": 57,
           "name": "Amphenol",
           "ticker": "APH",
           "weight": "0.31",
@@ -158,17 +150,25 @@
           "industry": "Electronic Components"
         },
         {
+          "rank": 57,
+          "name": "KLA Corporation",
+          "ticker": "KLAC",
+          "weight": "0.30",
+          "sector": "Information Technology",
+          "industry": "Semiconductor Materials & Equipment"
+        },
+        {
           "rank": 62,
-          "name": "Qualcomm",
-          "ticker": "QCOM",
-          "weight": "0.29",
+          "name": "Analog Devices",
+          "ticker": "ADI",
+          "weight": "0.28",
           "sector": "Information Technology",
           "industry": "Semiconductors"
         },
         {
           "rank": 63,
-          "name": "Analog Devices",
-          "ticker": "ADI",
+          "name": "Qualcomm",
+          "ticker": "QCOM",
           "weight": "0.28",
           "sector": "Information Technology",
           "industry": "Semiconductors"
@@ -198,10 +198,10 @@
           "industry": "Technology Hardware, Storage & Peripherals"
         },
         {
-          "rank": 82,
+          "rank": 84,
           "name": "Accenture",
           "ticker": "ACN",
-          "weight": "0.21",
+          "weight": "0.20",
           "sector": "Information Technology",
           "industry": "IT Consulting & Other Services"
         },
@@ -209,12 +209,12 @@
           "rank": 85,
           "name": "Salesforce",
           "ticker": "CRM",
-          "weight": "0.21",
+          "weight": "0.20",
           "sector": "Information Technology",
           "industry": "Application Software"
         },
         {
-          "rank": 97,
+          "rank": 95,
           "name": "Fortinet",
           "ticker": "FTNT",
           "weight": "0.19",
@@ -233,7 +233,7 @@
           "rank": 106,
           "name": "Dell Technologies",
           "ticker": "DELL",
-          "weight": "0.17",
+          "weight": "0.16",
           "sector": "Information Technology",
           "industry": "Technology Hardware, Storage & Peripherals"
         },
@@ -246,15 +246,15 @@
           "industry": "Communications Equipment"
         },
         {
-          "rank": 124,
+          "rank": 128,
           "name": "Synopsys",
           "ticker": "SNPS",
-          "weight": "0.15",
+          "weight": "0.14",
           "sector": "Information Technology",
           "industry": "Application Software"
         },
         {
-          "rank": 130,
+          "rank": 131,
           "name": "Cadence Design Systems",
           "ticker": "CDNS",
           "weight": "0.14",
@@ -270,7 +270,7 @@
           "industry": "Electronic Components"
         },
         {
-          "rank": 139,
+          "rank": 141,
           "name": "ServiceNow",
           "ticker": "NOW",
           "weight": "0.13",
@@ -278,15 +278,15 @@
           "industry": "Systems Software"
         },
         {
-          "rank": 144,
+          "rank": 146,
           "name": "Adobe Inc.",
           "ticker": "ADBE",
-          "weight": "0.13",
+          "weight": "0.12",
           "sector": "Information Technology",
           "industry": "Application Software"
         },
         {
-          "rank": 155,
+          "rank": 157,
           "name": "Monolithic Power Systems",
           "ticker": "MPWR",
           "weight": "0.12",
@@ -294,7 +294,7 @@
           "industry": "Semiconductors"
         },
         {
-          "rank": 157,
+          "rank": 160,
           "name": "Intuit",
           "ticker": "INTU",
           "weight": "0.12",
@@ -310,7 +310,7 @@
           "industry": "Application Software"
         },
         {
-          "rank": 182,
+          "rank": 183,
           "name": "NXP Semiconductors",
           "ticker": "NXPI",
           "weight": "0.10",
@@ -318,7 +318,7 @@
           "industry": "Semiconductors"
         },
         {
-          "rank": 184,
+          "rank": 187,
           "name": "Hewlett Packard Enterprise",
           "ticker": "HPE",
           "weight": "0.10",
@@ -327,14 +327,6 @@
         },
         {
           "rank": 191,
-          "name": "Lumentum",
-          "ticker": "LITE",
-          "weight": "0.10",
-          "sector": "Information Technology",
-          "industry": "Communications Equipment"
-        },
-        {
-          "rank": 197,
           "name": "TE Connectivity",
           "ticker": "TEL",
           "weight": "0.10",
@@ -342,7 +334,15 @@
           "industry": "Electronic Manufacturing Services"
         },
         {
-          "rank": 203,
+          "rank": 192,
+          "name": "Lumentum",
+          "ticker": "LITE",
+          "weight": "0.10",
+          "sector": "Information Technology",
+          "industry": "Communications Equipment"
+        },
+        {
+          "rank": 209,
           "name": "Coherent Corp.",
           "ticker": "COHR",
           "weight": "0.09",
@@ -350,7 +350,7 @@
           "industry": "Electronic Components"
         },
         {
-          "rank": 207,
+          "rank": 210,
           "name": "Keysight Technologies",
           "ticker": "KEYS",
           "weight": "0.09",
@@ -358,7 +358,15 @@
           "industry": "Electronic Equipment & Instruments"
         },
         {
-          "rank": 237,
+          "rank": 242,
+          "name": "Everpure",
+          "ticker": "P",
+          "weight": "0.07",
+          "sector": "Information Technology",
+          "industry": "Technology Hardware, Storage & Peripherals"
+        },
+        {
+          "rank": 246,
           "name": "Autodesk",
           "ticker": "ADSK",
           "weight": "0.07",
@@ -366,20 +374,12 @@
           "industry": "Application Software"
         },
         {
-          "rank": 244,
+          "rank": 249,
           "name": "Roper Technologies",
           "ticker": "ROP",
           "weight": "0.07",
           "sector": "Information Technology",
           "industry": "Electronic Equipment & Instruments"
-        },
-        {
-          "rank": 248,
-          "name": "Everpure",
-          "ticker": "P",
-          "weight": "0.07",
-          "sector": "Information Technology",
-          "industry": "Technology Hardware, Storage & Peripherals"
         },
         {
           "rank": 257,
@@ -390,7 +390,7 @@
           "industry": "Communications Equipment"
         },
         {
-          "rank": 264,
+          "rank": 265,
           "name": "NetApp",
           "ticker": "NTAP",
           "weight": "0.06",
@@ -398,7 +398,7 @@
           "industry": "Technology Hardware, Storage & Peripherals"
         },
         {
-          "rank": 268,
+          "rank": 270,
           "name": "Teradyne",
           "ticker": "TER",
           "weight": "0.06",
@@ -414,7 +414,7 @@
           "industry": "Application Software"
         },
         {
-          "rank": 285,
+          "rank": 283,
           "name": "Microchip Technology",
           "ticker": "MCHP",
           "weight": "0.06",
@@ -422,23 +422,7 @@
           "industry": "Semiconductors"
         },
         {
-          "rank": 293,
-          "name": "Flex Ltd.",
-          "ticker": "FLEX",
-          "weight": "0.05",
-          "sector": "Information Technology",
-          "industry": "Electronic Manufacturing Services"
-        },
-        {
-          "rank": 299,
-          "name": "Jabil",
-          "ticker": "JBL",
-          "weight": "0.05",
-          "sector": "Information Technology",
-          "industry": "Electronic Manufacturing Services"
-        },
-        {
-          "rank": 300,
+          "rank": 295,
           "name": "Workday, Inc.",
           "ticker": "WDAY",
           "weight": "0.05",
@@ -446,7 +430,23 @@
           "industry": "Application Software"
         },
         {
-          "rank": 306,
+          "rank": 298,
+          "name": "Flex Ltd.",
+          "ticker": "FLEX",
+          "weight": "0.05",
+          "sector": "Information Technology",
+          "industry": "Electronic Manufacturing Services"
+        },
+        {
+          "rank": 300,
+          "name": "Jabil",
+          "ticker": "JBL",
+          "weight": "0.05",
+          "sector": "Information Technology",
+          "industry": "Electronic Manufacturing Services"
+        },
+        {
+          "rank": 304,
           "name": "Teledyne Technologies",
           "ticker": "TDY",
           "weight": "0.05",
@@ -454,15 +454,7 @@
           "industry": "Electronic Equipment & Instruments"
         },
         {
-          "rank": 323,
-          "name": "ON Semiconductor",
-          "ticker": "ON",
-          "weight": "0.04",
-          "sector": "Information Technology",
-          "industry": "Semiconductors"
-        },
-        {
-          "rank": 331,
+          "rank": 321,
           "name": "HP Inc.",
           "ticker": "HPQ",
           "weight": "0.04",
@@ -470,15 +462,23 @@
           "industry": "Technology Hardware, Storage & Peripherals"
         },
         {
-          "rank": 333,
-          "name": "Verisign",
-          "ticker": "VRSN",
+          "rank": 325,
+          "name": "ON Semiconductor",
+          "ticker": "ON",
           "weight": "0.04",
           "sector": "Information Technology",
-          "industry": "Internet Services & Infrastructure"
+          "industry": "Semiconductors"
         },
         {
-          "rank": 334,
+          "rank": 327,
+          "name": "Twilio",
+          "ticker": "TWLO",
+          "weight": "0.04",
+          "sector": "Information Technology",
+          "industry": "Systems Software"
+        },
+        {
+          "rank": 333,
           "name": "Cognizant",
           "ticker": "CTSH",
           "weight": "0.04",
@@ -486,12 +486,12 @@
           "industry": "IT Consulting & Other Services"
         },
         {
-          "rank": 343,
-          "name": "Twilio",
-          "ticker": "TWLO",
+          "rank": 334,
+          "name": "Verisign",
+          "ticker": "VRSN",
           "weight": "0.04",
           "sector": "Information Technology",
-          "industry": "Systems Software"
+          "industry": "Internet Services & Infrastructure"
         },
         {
           "rank": 348,
@@ -502,7 +502,7 @@
           "industry": "Communications Equipment"
         },
         {
-          "rank": 355,
+          "rank": 358,
           "name": "Qnity Electronics",
           "ticker": "Q",
           "weight": "0.04",
@@ -510,7 +510,7 @@
           "industry": "Semiconductor Materials & Equipment"
         },
         {
-          "rank": 361,
+          "rank": 363,
           "name": "CDW Corporation",
           "ticker": "CDW",
           "weight": "0.04",
@@ -518,7 +518,7 @@
           "industry": "Technology Distributors"
         },
         {
-          "rank": 371,
+          "rank": 372,
           "name": "PTC Inc.",
           "ticker": "PTC",
           "weight": "0.03",
@@ -534,15 +534,7 @@
           "industry": "Semiconductors"
         },
         {
-          "rank": 407,
-          "name": "Akamai Technologies",
-          "ticker": "AKAM",
-          "weight": "0.03",
-          "sector": "Information Technology",
-          "industry": "Internet Services & Infrastructure"
-        },
-        {
-          "rank": 409,
+          "rank": 408,
           "name": "Gen Digital",
           "ticker": "GEN",
           "weight": "0.03",
@@ -550,7 +542,15 @@
           "industry": "Systems Software"
         },
         {
-          "rank": 422,
+          "rank": 409,
+          "name": "Akamai Technologies",
+          "ticker": "AKAM",
+          "weight": "0.03",
+          "sector": "Information Technology",
+          "industry": "Internet Services & Infrastructure"
+        },
+        {
+          "rank": 417,
           "name": "First Solar",
           "ticker": "FSLR",
           "weight": "0.03",
@@ -558,12 +558,20 @@
           "industry": "Semiconductors"
         },
         {
-          "rank": 429,
+          "rank": 428,
           "name": "Zebra Technologies",
           "ticker": "ZBRA",
           "weight": "0.02",
           "sector": "Information Technology",
           "industry": "Electronic Equipment & Instruments"
+        },
+        {
+          "rank": 432,
+          "name": "Supermicro",
+          "ticker": "SMCI",
+          "weight": "0.02",
+          "sector": "Information Technology",
+          "industry": "Technology Hardware, Storage & Peripherals"
         },
         {
           "rank": 433,
@@ -574,15 +582,7 @@
           "industry": "Application Software"
         },
         {
-          "rank": 434,
-          "name": "Supermicro",
-          "ticker": "SMCI",
-          "weight": "0.02",
-          "sector": "Information Technology",
-          "industry": "Technology Hardware, Storage & Peripherals"
-        },
-        {
-          "rank": 447,
+          "rank": 453,
           "name": "Fair Isaac",
           "ticker": "FICO",
           "weight": "0.02",
@@ -590,7 +590,7 @@
           "industry": "Application Software"
         },
         {
-          "rank": 455,
+          "rank": 456,
           "name": "Trimble Inc.",
           "ticker": "TRMB",
           "weight": "0.02",
@@ -598,7 +598,7 @@
           "industry": "Application Software"
         },
         {
-          "rank": 459,
+          "rank": 462,
           "name": "GoDaddy",
           "ticker": "GDDY",
           "weight": "0.02",
@@ -606,7 +606,7 @@
           "industry": "Internet Services & Infrastructure"
         },
         {
-          "rank": 472,
+          "rank": 473,
           "name": "Gartner",
           "ticker": "IT",
           "weight": "0.02",
@@ -617,7 +617,7 @@
     },
     {
       "sector": "Financials",
-      "total_percent": "12.21",
+      "total_percent": "12.18",
       "companies": [
         {
           "rank": 10,
@@ -639,7 +639,7 @@
           "rank": 15,
           "name": "Visa Inc.",
           "ticker": "V",
-          "weight": "1.17",
+          "weight": "1.18",
           "sector": "Financials",
           "industry": "Transaction & Payment Processing Services"
         },
@@ -660,10 +660,10 @@
           "industry": "Diversified Banks"
         },
         {
-          "rank": 45,
+          "rank": 47,
           "name": "Goldman Sachs",
           "ticker": "GS",
-          "weight": "0.38",
+          "weight": "0.37",
           "sector": "Financials",
           "industry": "Investment Banking & Brokerage"
         },
@@ -692,7 +692,7 @@
           "industry": "Diversified Banks"
         },
         {
-          "rank": 67,
+          "rank": 66,
           "name": "BlackRock",
           "ticker": "BLK",
           "weight": "0.25",
@@ -700,7 +700,7 @@
           "industry": "Asset Management & Custody Banks"
         },
         {
-          "rank": 68,
+          "rank": 69,
           "name": "American Express",
           "ticker": "AXP",
           "weight": "0.25",
@@ -708,7 +708,7 @@
           "industry": "Consumer Finance"
         },
         {
-          "rank": 73,
+          "rank": 72,
           "name": "Charles Schwab Corporation",
           "ticker": "SCHW",
           "weight": "0.24",
@@ -732,7 +732,7 @@
           "industry": "Property & Casualty Insurance"
         },
         {
-          "rank": 88,
+          "rank": 89,
           "name": "Chubb Limited",
           "ticker": "CB",
           "weight": "0.20",
@@ -757,14 +757,6 @@
         },
         {
           "rank": 113,
-          "name": "Marsh McLennan",
-          "ticker": "MRSH",
-          "weight": "0.16",
-          "sector": "Financials",
-          "industry": "Insurance Brokers"
-        },
-        {
-          "rank": 114,
           "name": "Intercontinental Exchange",
           "ticker": "ICE",
           "weight": "0.16",
@@ -772,7 +764,15 @@
           "industry": "Financial Exchanges & Data"
         },
         {
-          "rank": 120,
+          "rank": 115,
+          "name": "Marsh McLennan",
+          "ticker": "MRSH",
+          "weight": "0.16",
+          "sector": "Financials",
+          "industry": "Insurance Brokers"
+        },
+        {
+          "rank": 121,
           "name": "BNY Mellon",
           "ticker": "BNY",
           "weight": "0.15",
@@ -780,7 +780,7 @@
           "industry": "Asset Management & Custody Banks"
         },
         {
-          "rank": 135,
+          "rank": 134,
           "name": "Blackstone Inc.",
           "ticker": "BX",
           "weight": "0.14",
@@ -788,7 +788,7 @@
           "industry": "Asset Management & Custody Banks"
         },
         {
-          "rank": 140,
+          "rank": 139,
           "name": "U.S. Bancorp",
           "ticker": "USB",
           "weight": "0.13",
@@ -796,7 +796,7 @@
           "industry": "Diversified Banks"
         },
         {
-          "rank": 145,
+          "rank": 143,
           "name": "PNC Financial Services",
           "ticker": "PNC",
           "weight": "0.13",
@@ -812,7 +812,7 @@
           "industry": "Property & Casualty Insurance"
         },
         {
-          "rank": 162,
+          "rank": 164,
           "name": "Arthur J. Gallagher & Co.",
           "ticker": "AJG",
           "weight": "0.11",
@@ -820,7 +820,7 @@
           "industry": "Insurance Brokers"
         },
         {
-          "rank": 167,
+          "rank": 166,
           "name": "Moody's Corporation",
           "ticker": "MCO",
           "weight": "0.11",
@@ -828,7 +828,7 @@
           "industry": "Financial Exchanges & Data"
         },
         {
-          "rank": 173,
+          "rank": 174,
           "name": "Aon plc",
           "ticker": "AON",
           "weight": "0.11",
@@ -836,7 +836,7 @@
           "industry": "Insurance Brokers"
         },
         {
-          "rank": 187,
+          "rank": 185,
           "name": "KKR & Co.",
           "ticker": "KKR",
           "weight": "0.10",
@@ -844,7 +844,7 @@
           "industry": "Asset Management & Custody Banks"
         },
         {
-          "rank": 193,
+          "rank": 188,
           "name": "Allstate",
           "ticker": "ALL",
           "weight": "0.10",
@@ -852,7 +852,7 @@
           "industry": "Property & Casualty Insurance"
         },
         {
-          "rank": 202,
+          "rank": 201,
           "name": "Robinhood Markets",
           "ticker": "HOOD",
           "weight": "0.09",
@@ -860,7 +860,7 @@
           "industry": "Investment Banking & Brokerage"
         },
         {
-          "rank": 216,
+          "rank": 213,
           "name": "Apollo Global Management",
           "ticker": "APO",
           "weight": "0.09",
@@ -868,7 +868,7 @@
           "industry": "Asset Management & Custody Banks"
         },
         {
-          "rank": 220,
+          "rank": 222,
           "name": "Truist Financial",
           "ticker": "TFC",
           "weight": "0.08",
@@ -876,7 +876,7 @@
           "industry": "Diversified Banks"
         },
         {
-          "rank": 222,
+          "rank": 223,
           "name": "Aflac",
           "ticker": "AFL",
           "weight": "0.08",
@@ -884,7 +884,7 @@
           "industry": "Life & Health Insurance"
         },
         {
-          "rank": 224,
+          "rank": 225,
           "name": "Nasdaq, Inc.",
           "ticker": "NDAQ",
           "weight": "0.08",
@@ -892,15 +892,15 @@
           "industry": "Financial Exchanges & Data"
         },
         {
-          "rank": 233,
+          "rank": 230,
           "name": "MetLife",
           "ticker": "MET",
-          "weight": "0.07",
+          "weight": "0.08",
           "sector": "Financials",
           "industry": "Life & Health Insurance"
         },
         {
-          "rank": 240,
+          "rank": 241,
           "name": "PayPal",
           "ticker": "PYPL",
           "weight": "0.07",
@@ -908,7 +908,7 @@
           "industry": "Transaction & Payment Processing Services"
         },
         {
-          "rank": 242,
+          "rank": 244,
           "name": "MSCI",
           "ticker": "MSCI",
           "weight": "0.07",
@@ -948,15 +948,7 @@
           "industry": "Transaction & Payment Processing Services"
         },
         {
-          "rank": 266,
-          "name": "Cboe Global Markets",
-          "ticker": "CBOE",
-          "weight": "0.06",
-          "sector": "Financials",
-          "industry": "Financial Exchanges & Data"
-        },
-        {
-          "rank": 267,
+          "rank": 263,
           "name": "American International Group",
           "ticker": "AIG",
           "weight": "0.06",
@@ -964,7 +956,15 @@
           "industry": "Multi-line Insurance"
         },
         {
-          "rank": 276,
+          "rank": 267,
+          "name": "Cboe Global Markets",
+          "ticker": "CBOE",
+          "weight": "0.06",
+          "sector": "Financials",
+          "industry": "Financial Exchanges & Data"
+        },
+        {
+          "rank": 273,
           "name": "Interactive Brokers",
           "ticker": "IBKR",
           "weight": "0.06",
@@ -972,7 +972,7 @@
           "industry": "Investment Banking & Brokerage"
         },
         {
-          "rank": 279,
+          "rank": 275,
           "name": "Prudential Financial",
           "ticker": "PRU",
           "weight": "0.06",
@@ -980,7 +980,7 @@
           "industry": "Life & Health Insurance"
         },
         {
-          "rank": 290,
+          "rank": 289,
           "name": "Hartford (The)",
           "ticker": "HIG",
           "weight": "0.05",
@@ -988,7 +988,7 @@
           "industry": "Property & Casualty Insurance"
         },
         {
-          "rank": 296,
+          "rank": 294,
           "name": "Arch Capital Group",
           "ticker": "ACGL",
           "weight": "0.05",
@@ -996,7 +996,7 @@
           "industry": "Property & Casualty Insurance"
         },
         {
-          "rank": 301,
+          "rank": 299,
           "name": "Willis Towers Watson",
           "ticker": "WTW",
           "weight": "0.05",
@@ -1004,15 +1004,7 @@
           "industry": "Insurance Brokers"
         },
         {
-          "rank": 309,
-          "name": "Corpay",
-          "ticker": "CPAY",
-          "weight": "0.05",
-          "sector": "Financials",
-          "industry": "Transaction & Payment Processing Services"
-        },
-        {
-          "rank": 316,
+          "rank": 313,
           "name": "Ares Management",
           "ticker": "ARES",
           "weight": "0.05",
@@ -1020,7 +1012,15 @@
           "industry": "Asset Management & Custody Banks"
         },
         {
-          "rank": 322,
+          "rank": 314,
+          "name": "Corpay",
+          "ticker": "CPAY",
+          "weight": "0.05",
+          "sector": "Financials",
+          "industry": "Transaction & Payment Processing Services"
+        },
+        {
+          "rank": 323,
           "name": "Northern Trust",
           "ticker": "NTRS",
           "weight": "0.04",
@@ -1028,7 +1028,7 @@
           "industry": "Asset Management & Custody Banks"
         },
         {
-          "rank": 329,
+          "rank": 330,
           "name": "Cincinnati Financial",
           "ticker": "CINF",
           "weight": "0.04",
@@ -1036,7 +1036,7 @@
           "industry": "Property & Casualty Insurance"
         },
         {
-          "rank": 330,
+          "rank": 331,
           "name": "M&T Bank",
           "ticker": "MTB",
           "weight": "0.04",
@@ -1052,7 +1052,7 @@
           "industry": "Regional Banks"
         },
         {
-          "rank": 342,
+          "rank": 338,
           "name": "Raymond James Financial",
           "ticker": "RJF",
           "weight": "0.04",
@@ -1060,7 +1060,7 @@
           "industry": "Investment Banking & Brokerage"
         },
         {
-          "rank": 346,
+          "rank": 345,
           "name": "Fiserv",
           "ticker": "FISV",
           "weight": "0.04",
@@ -1068,7 +1068,7 @@
           "industry": "Transaction & Payment Processing Services"
         },
         {
-          "rank": 363,
+          "rank": 362,
           "name": "Citizens Financial Group",
           "ticker": "CFG",
           "weight": "0.04",
@@ -1076,7 +1076,7 @@
           "industry": "Regional Banks"
         },
         {
-          "rank": 375,
+          "rank": 369,
           "name": "Coinbase",
           "ticker": "COIN",
           "weight": "0.03",
@@ -1084,7 +1084,7 @@
           "industry": "Financial Exchanges & Data"
         },
         {
-          "rank": 376,
+          "rank": 374,
           "name": "Brown & Brown",
           "ticker": "BRO",
           "weight": "0.03",
@@ -1100,7 +1100,7 @@
           "industry": "Regional Banks"
         },
         {
-          "rank": 385,
+          "rank": 381,
           "name": "T. Rowe Price",
           "ticker": "TROW",
           "weight": "0.03",
@@ -1108,7 +1108,7 @@
           "industry": "Asset Management & Custody Banks"
         },
         {
-          "rank": 391,
+          "rank": 390,
           "name": "Global Payments",
           "ticker": "GPN",
           "weight": "0.03",
@@ -1116,7 +1116,7 @@
           "industry": "Transaction & Payment Processing Services"
         },
         {
-          "rank": 392,
+          "rank": 391,
           "name": "Synchrony Financial",
           "ticker": "SYF",
           "weight": "0.03",
@@ -1124,7 +1124,7 @@
           "industry": "Consumer Finance"
         },
         {
-          "rank": 399,
+          "rank": 398,
           "name": "Principal Financial Group",
           "ticker": "PFG",
           "weight": "0.03",
@@ -1132,7 +1132,7 @@
           "industry": "Life & Health Insurance"
         },
         {
-          "rank": 413,
+          "rank": 412,
           "name": "Loews Corporation",
           "ticker": "L",
           "weight": "0.03",
@@ -1148,7 +1148,7 @@
           "industry": "Property & Casualty Insurance"
         },
         {
-          "rank": 421,
+          "rank": 425,
           "name": "KeyCorp",
           "ticker": "KEY",
           "weight": "0.03",
@@ -1156,7 +1156,7 @@
           "industry": "Regional Banks"
         },
         {
-          "rank": 432,
+          "rank": 429,
           "name": "Rocket Companies",
           "ticker": "RKT",
           "weight": "0.02",
@@ -1164,7 +1164,7 @@
           "industry": "Commercial & Residential Mortgage Finance"
         },
         {
-          "rank": 438,
+          "rank": 437,
           "name": "Assurant",
           "ticker": "AIZ",
           "weight": "0.02",
@@ -1172,7 +1172,7 @@
           "industry": "Multi-line Insurance"
         },
         {
-          "rank": 449,
+          "rank": 448,
           "name": "Everest Group",
           "ticker": "EG",
           "weight": "0.02",
@@ -1188,7 +1188,7 @@
           "industry": "Transaction & Payment Processing Services"
         },
         {
-          "rank": 460,
+          "rank": 461,
           "name": "Invesco",
           "ticker": "IVZ",
           "weight": "0.02",
@@ -1196,7 +1196,7 @@
           "industry": "Asset Management & Custody Banks"
         },
         {
-          "rank": 474,
+          "rank": 475,
           "name": "FactSet",
           "ticker": "FDS",
           "weight": "0.02",
@@ -1205,14 +1205,6 @@
         },
         {
           "rank": 476,
-          "name": "Jack Henry & Associates",
-          "ticker": "JKHY",
-          "weight": "0.02",
-          "sector": "Financials",
-          "industry": "Transaction & Payment Processing Services"
-        },
-        {
-          "rank": 477,
           "name": "Globe Life",
           "ticker": "GL",
           "weight": "0.02",
@@ -1220,7 +1212,15 @@
           "industry": "Life & Health Insurance"
         },
         {
-          "rank": 488,
+          "rank": 477,
+          "name": "Jack Henry & Associates",
+          "ticker": "JKHY",
+          "weight": "0.02",
+          "sector": "Financials",
+          "industry": "Transaction & Payment Processing Services"
+        },
+        {
+          "rank": 487,
           "name": "Franklin Resources",
           "ticker": "BEN",
           "weight": "0.01",
@@ -1239,13 +1239,13 @@
     },
     {
       "sector": "Health Care",
-      "total_percent": "10.22",
+      "total_percent": "10.20",
       "companies": [
         {
           "rank": 11,
           "name": "Lilly (Eli)",
           "ticker": "LLY",
-          "weight": "1.67",
+          "weight": "1.66",
           "sector": "Health Care",
           "industry": "Pharmaceuticals"
         },
@@ -1293,7 +1293,7 @@
           "rank": 42,
           "name": "Amgen",
           "ticker": "AMGN",
-          "weight": "0.41",
+          "weight": "0.40",
           "sector": "Health Care",
           "industry": "Biotechnology"
         },
@@ -1301,7 +1301,7 @@
           "rank": 56,
           "name": "Gilead Sciences",
           "ticker": "GILD",
-          "weight": "0.31",
+          "weight": "0.30",
           "sector": "Health Care",
           "industry": "Biotechnology"
         },
@@ -1315,30 +1315,30 @@
         },
         {
           "rank": 74,
-          "name": "Pfizer",
-          "ticker": "PFE",
-          "weight": "0.23",
-          "sector": "Health Care",
-          "industry": "Pharmaceuticals"
-        },
-        {
-          "rank": 75,
           "name": "Danaher Corporation",
           "ticker": "DHR",
-          "weight": "0.23",
+          "weight": "0.24",
           "sector": "Health Care",
           "industry": "Life Sciences Tools & Services"
         },
         {
-          "rank": 76,
+          "rank": 75,
           "name": "Intuitive Surgical",
           "ticker": "ISRG",
-          "weight": "0.23",
+          "weight": "0.24",
           "sector": "Health Care",
           "industry": "Health Care Equipment"
         },
         {
-          "rank": 80,
+          "rank": 76,
+          "name": "Pfizer",
+          "ticker": "PFE",
+          "weight": "0.24",
+          "sector": "Health Care",
+          "industry": "Pharmaceuticals"
+        },
+        {
+          "rank": 81,
           "name": "Vertex Pharmaceuticals",
           "ticker": "VRTX",
           "weight": "0.21",
@@ -1355,19 +1355,19 @@
         },
         {
           "rank": 98,
-          "name": "Medtronic",
-          "ticker": "MDT",
-          "weight": "0.18",
-          "sector": "Health Care",
-          "industry": "Health Care Equipment"
-        },
-        {
-          "rank": 100,
           "name": "Bristol Myers Squibb",
           "ticker": "BMY",
           "weight": "0.18",
           "sector": "Health Care",
           "industry": "Pharmaceuticals"
+        },
+        {
+          "rank": 99,
+          "name": "Medtronic",
+          "ticker": "MDT",
+          "weight": "0.18",
+          "sector": "Health Care",
+          "industry": "Health Care Equipment"
         },
         {
           "rank": 108,
@@ -1394,15 +1394,15 @@
           "industry": "Health Care Equipment"
         },
         {
-          "rank": 126,
+          "rank": 124,
           "name": "Moderna",
           "ticker": "MRNA",
-          "weight": "0.14",
+          "weight": "0.15",
           "sector": "Health Care",
           "industry": "Biotechnology"
         },
         {
-          "rank": 142,
+          "rank": 140,
           "name": "Elevance Health",
           "ticker": "ELV",
           "weight": "0.13",
@@ -1418,15 +1418,7 @@
           "industry": "Health Care Facilities"
         },
         {
-          "rank": 175,
-          "name": "Cencora",
-          "ticker": "COR",
-          "weight": "0.11",
-          "sector": "Health Care",
-          "industry": "Health Care Distributors"
-        },
-        {
-          "rank": 176,
+          "rank": 172,
           "name": "Cigna",
           "ticker": "CI",
           "weight": "0.11",
@@ -1434,7 +1426,15 @@
           "industry": "Health Care Services"
         },
         {
-          "rank": 180,
+          "rank": 177,
+          "name": "Cencora",
+          "ticker": "COR",
+          "weight": "0.11",
+          "sector": "Health Care",
+          "industry": "Health Care Distributors"
+        },
+        {
+          "rank": 181,
           "name": "Boston Scientific",
           "ticker": "BSX",
           "weight": "0.10",
@@ -1442,7 +1442,7 @@
           "industry": "Health Care Equipment"
         },
         {
-          "rank": 195,
+          "rank": 193,
           "name": "Cardinal Health",
           "ticker": "CAH",
           "weight": "0.10",
@@ -1458,6 +1458,14 @@
           "industry": "Health Care Equipment"
         },
         {
+          "rank": 207,
+          "name": "Idexx Laboratories",
+          "ticker": "IDXX",
+          "weight": "0.09",
+          "sector": "Health Care",
+          "industry": "Health Care Equipment"
+        },
+        {
           "rank": 208,
           "name": "Becton Dickinson",
           "ticker": "BDX",
@@ -1466,23 +1474,7 @@
           "industry": "Health Care Equipment"
         },
         {
-          "rank": 210,
-          "name": "Idexx Laboratories",
-          "ticker": "IDXX",
-          "weight": "0.09",
-          "sector": "Health Care",
-          "industry": "Health Care Equipment"
-        },
-        {
           "rank": 217,
-          "name": "Agilent Technologies",
-          "ticker": "A",
-          "weight": "0.08",
-          "sector": "Health Care",
-          "industry": "Life Sciences Tools & Services"
-        },
-        {
-          "rank": 218,
           "name": "Humana",
           "ticker": "HUM",
           "weight": "0.08",
@@ -1490,7 +1482,15 @@
           "industry": "Managed Health Care"
         },
         {
-          "rank": 227,
+          "rank": 218,
+          "name": "Agilent Technologies",
+          "ticker": "A",
+          "weight": "0.08",
+          "sector": "Health Care",
+          "industry": "Life Sciences Tools & Services"
+        },
+        {
+          "rank": 229,
           "name": "Waters Corporation",
           "ticker": "WAT",
           "weight": "0.08",
@@ -1498,7 +1498,7 @@
           "industry": "Life Sciences Tools & Services"
         },
         {
-          "rank": 250,
+          "rank": 248,
           "name": "IQVIA",
           "ticker": "IQV",
           "weight": "0.07",
@@ -1506,7 +1506,7 @@
           "industry": "Life Sciences Tools & Services"
         },
         {
-          "rank": 251,
+          "rank": 250,
           "name": "Biogen",
           "ticker": "BIIB",
           "weight": "0.07",
@@ -1514,7 +1514,7 @@
           "industry": "Biotechnology"
         },
         {
-          "rank": 259,
+          "rank": 260,
           "name": "Veeva Systems",
           "ticker": "VEEV",
           "weight": "0.06",
@@ -1522,7 +1522,7 @@
           "industry": "Health Care Technology"
         },
         {
-          "rank": 282,
+          "rank": 281,
           "name": "Illumina, Inc.",
           "ticker": "ILMN",
           "weight": "0.06",
@@ -1530,7 +1530,7 @@
           "industry": "Life Sciences Tools & Services"
         },
         {
-          "rank": 283,
+          "rank": 284,
           "name": "GE HealthCare",
           "ticker": "GEHC",
           "weight": "0.06",
@@ -1546,7 +1546,7 @@
           "industry": "Health Care Equipment"
         },
         {
-          "rank": 291,
+          "rank": 290,
           "name": "Mettler Toledo",
           "ticker": "MTD",
           "weight": "0.05",
@@ -1554,7 +1554,7 @@
           "industry": "Life Sciences Tools & Services"
         },
         {
-          "rank": 294,
+          "rank": 292,
           "name": "Zoetis",
           "ticker": "ZTS",
           "weight": "0.05",
@@ -1562,15 +1562,7 @@
           "industry": "Pharmaceuticals"
         },
         {
-          "rank": 304,
-          "name": "Labcorp",
-          "ticker": "LH",
-          "weight": "0.05",
-          "sector": "Health Care",
-          "industry": "Health Care Services"
-        },
-        {
-          "rank": 305,
+          "rank": 301,
           "name": "Centene Corporation",
           "ticker": "CNC",
           "weight": "0.05",
@@ -1578,15 +1570,15 @@
           "industry": "Managed Health Care"
         },
         {
-          "rank": 311,
-          "name": "Quest Diagnostics",
-          "ticker": "DGX",
+          "rank": 305,
+          "name": "Labcorp",
+          "ticker": "LH",
           "weight": "0.05",
           "sector": "Health Care",
           "industry": "Health Care Services"
         },
         {
-          "rank": 313,
+          "rank": 310,
           "name": "Dexcom",
           "ticker": "DXCM",
           "weight": "0.05",
@@ -1594,7 +1586,15 @@
           "industry": "Health Care Equipment"
         },
         {
-          "rank": 341,
+          "rank": 312,
+          "name": "Quest Diagnostics",
+          "ticker": "DGX",
+          "weight": "0.05",
+          "sector": "Health Care",
+          "industry": "Health Care Services"
+        },
+        {
+          "rank": 340,
           "name": "West Pharmaceutical Services",
           "ticker": "WST",
           "weight": "0.04",
@@ -1602,20 +1602,12 @@
           "industry": "Health Care Supplies"
         },
         {
-          "rank": 356,
+          "rank": 357,
           "name": "Steris",
           "ticker": "STE",
           "weight": "0.04",
           "sector": "Health Care",
           "industry": "Health Care Equipment"
-        },
-        {
-          "rank": 364,
-          "name": "Viatris",
-          "ticker": "VTRS",
-          "weight": "0.04",
-          "sector": "Health Care",
-          "industry": "Pharmaceuticals"
         },
         {
           "rank": 365,
@@ -1626,7 +1618,15 @@
           "industry": ""
         },
         {
-          "rank": 384,
+          "rank": 366,
+          "name": "Viatris",
+          "ticker": "VTRS",
+          "weight": "0.04",
+          "sector": "Health Care",
+          "industry": "Pharmaceuticals"
+        },
+        {
+          "rank": 385,
           "name": "Incyte",
           "ticker": "INCY",
           "weight": "0.03",
@@ -1634,7 +1634,7 @@
           "industry": "Biotechnology"
         },
         {
-          "rank": 389,
+          "rank": 392,
           "name": "Zimmer Biomet",
           "ticker": "ZBH",
           "weight": "0.03",
@@ -1642,7 +1642,7 @@
           "industry": "Health Care Equipment"
         },
         {
-          "rank": 403,
+          "rank": 404,
           "name": "Revvity",
           "ticker": "RVTY",
           "weight": "0.03",
@@ -1650,7 +1650,7 @@
           "industry": "Health Care Equipment"
         },
         {
-          "rank": 415,
+          "rank": 414,
           "name": "Charles River Laboratories",
           "ticker": "CRL",
           "weight": "0.03",
@@ -1658,7 +1658,7 @@
           "industry": "Life Sciences Tools & Services"
         },
         {
-          "rank": 452,
+          "rank": 451,
           "name": "Baxter International",
           "ticker": "BAX",
           "weight": "0.02",
@@ -1666,7 +1666,7 @@
           "industry": "Health Care Equipment"
         },
         {
-          "rank": 456,
+          "rank": 457,
           "name": "Solventum",
           "ticker": "SOLV",
           "weight": "0.02",
@@ -1674,7 +1674,7 @@
           "industry": "Health Care Technology"
         },
         {
-          "rank": 470,
+          "rank": 471,
           "name": "Cooper Companies (The)",
           "ticker": "COO",
           "weight": "0.02",
@@ -1682,7 +1682,7 @@
           "industry": "Health Care Supplies"
         },
         {
-          "rank": 483,
+          "rank": 482,
           "name": "Insulet Corporation",
           "ticker": "PODD",
           "weight": "0.02",
@@ -1691,19 +1691,19 @@
         },
         {
           "rank": 484,
-          "name": "Align Technology",
-          "ticker": "ALGN",
-          "weight": "0.02",
-          "sector": "Health Care",
-          "industry": "Health Care Supplies"
-        },
-        {
-          "rank": 485,
           "name": "Universal Health Services",
           "ticker": "UHS",
           "weight": "0.02",
           "sector": "Health Care",
           "industry": "Health Care Facilities"
+        },
+        {
+          "rank": 485,
+          "name": "Align Technology",
+          "ticker": "ALGN",
+          "weight": "0.02",
+          "sector": "Health Care",
+          "industry": "Health Care Supplies"
         },
         {
           "rank": 493,
@@ -1725,13 +1725,13 @@
     },
     {
       "sector": "Consumer Discretionary",
-      "total_percent": "9.74",
+      "total_percent": "9.73",
       "companies": [
         {
           "rank": 4,
           "name": "Amazon",
           "ticker": "AMZN",
-          "weight": "4.14",
+          "weight": "4.19",
           "sector": "Consumer Discretionary",
           "industry": "Broadline Retail"
         },
@@ -1739,7 +1739,7 @@
           "rank": 9,
           "name": "Tesla, Inc.",
           "ticker": "TSLA",
-          "weight": "1.76",
+          "weight": "1.74",
           "sector": "Consumer Discretionary",
           "industry": "Automobile Manufacturers"
         },
@@ -1747,7 +1747,7 @@
           "rank": 30,
           "name": "Home Depot (The)",
           "ticker": "HD",
-          "weight": "0.53",
+          "weight": "0.52",
           "sector": "Consumer Discretionary",
           "industry": "Home Improvement Retail"
         },
@@ -1755,12 +1755,12 @@
           "rank": 54,
           "name": "McDonald's",
           "ticker": "MCD",
-          "weight": "0.32",
+          "weight": "0.31",
           "sector": "Consumer Discretionary",
           "industry": "Restaurants"
         },
         {
-          "rank": 70,
+          "rank": 73,
           "name": "TJX Companies",
           "ticker": "TJX",
           "weight": "0.24",
@@ -1768,7 +1768,7 @@
           "industry": "Apparel Retail"
         },
         {
-          "rank": 91,
+          "rank": 94,
           "name": "Lowe's",
           "ticker": "LOW",
           "weight": "0.19",
@@ -1776,7 +1776,7 @@
           "industry": "Home Improvement Retail"
         },
         {
-          "rank": 95,
+          "rank": 97,
           "name": "Starbucks",
           "ticker": "SBUX",
           "weight": "0.19",
@@ -1784,7 +1784,7 @@
           "industry": "Restaurants"
         },
         {
-          "rank": 99,
+          "rank": 100,
           "name": "Booking Holdings",
           "ticker": "BKNG",
           "weight": "0.18",
@@ -1795,15 +1795,15 @@
           "rank": 137,
           "name": "Marriott International",
           "ticker": "MAR",
-          "weight": "0.14",
+          "weight": "0.13",
           "sector": "Consumer Discretionary",
           "industry": "Hotels, Resorts & Cruise Lines"
         },
         {
-          "rank": 141,
+          "rank": 145,
           "name": "Royal Caribbean Group",
           "ticker": "RCL",
-          "weight": "0.13",
+          "weight": "0.12",
           "sector": "Consumer Discretionary",
           "industry": "Hotels, Resorts & Cruise Lines"
         },
@@ -1824,10 +1824,10 @@
           "industry": "Hotels, Resorts & Cruise Lines"
         },
         {
-          "rank": 163,
+          "rank": 151,
           "name": "General Motors",
           "ticker": "GM",
-          "weight": "0.11",
+          "weight": "0.12",
           "sector": "Consumer Discretionary",
           "industry": "Automobile Manufacturers"
         },
@@ -1840,15 +1840,15 @@
           "industry": "Automotive Retail"
         },
         {
-          "rank": 181,
+          "rank": 178,
           "name": "DoorDash",
           "ticker": "DASH",
-          "weight": "0.10",
+          "weight": "0.11",
           "sector": "Consumer Discretionary",
           "industry": "Specialized Consumer Services"
         },
         {
-          "rank": 186,
+          "rank": 190,
           "name": "Ross Stores",
           "ticker": "ROST",
           "weight": "0.10",
@@ -1856,7 +1856,7 @@
           "industry": "Apparel Retail"
         },
         {
-          "rank": 204,
+          "rank": 203,
           "name": "Carvana",
           "ticker": "CVNA",
           "weight": "0.09",
@@ -1864,7 +1864,15 @@
           "industry": "Automotive Retail"
         },
         {
-          "rank": 234,
+          "rank": 226,
+          "name": "Ford Motor Company",
+          "ticker": "F",
+          "weight": "0.08",
+          "sector": "Consumer Discretionary",
+          "industry": "Automobile Manufacturers"
+        },
+        {
+          "rank": 237,
           "name": "AutoZone",
           "ticker": "AZO",
           "weight": "0.07",
@@ -1872,15 +1880,7 @@
           "industry": "Automotive Retail"
         },
         {
-          "rank": 238,
-          "name": "Ford Motor Company",
-          "ticker": "F",
-          "weight": "0.07",
-          "sector": "Consumer Discretionary",
-          "industry": "Automobile Manufacturers"
-        },
-        {
-          "rank": 241,
+          "rank": 240,
           "name": "Garmin",
           "ticker": "GRMN",
           "weight": "0.07",
@@ -1896,7 +1896,7 @@
           "industry": "Restaurants"
         },
         {
-          "rank": 249,
+          "rank": 252,
           "name": "Yum! Brands",
           "ticker": "YUM",
           "weight": "0.07",
@@ -1912,15 +1912,7 @@
           "industry": "Broadline Retail"
         },
         {
-          "rank": 263,
-          "name": "Carnival Corporation",
-          "ticker": "CCL",
-          "weight": "0.06",
-          "sector": "Consumer Discretionary",
-          "industry": "Hotels, Resorts & Cruise Lines"
-        },
-        {
-          "rank": 270,
+          "rank": 264,
           "name": "Nike, Inc.",
           "ticker": "NKE",
           "weight": "0.06",
@@ -1928,7 +1920,15 @@
           "industry": "Apparel, Accessories & Luxury Goods"
         },
         {
-          "rank": 298,
+          "rank": 266,
+          "name": "Carnival Corporation",
+          "ticker": "CCL",
+          "weight": "0.06",
+          "sector": "Consumer Discretionary",
+          "industry": "Hotels, Resorts & Cruise Lines"
+        },
+        {
+          "rank": 302,
           "name": "D. R. Horton",
           "ticker": "DHI",
           "weight": "0.05",
@@ -1936,7 +1936,7 @@
           "industry": "Homebuilding"
         },
         {
-          "rank": 325,
+          "rank": 328,
           "name": "Darden Restaurants",
           "ticker": "DRI",
           "weight": "0.04",
@@ -1944,15 +1944,7 @@
           "industry": "Restaurants"
         },
         {
-          "rank": 328,
-          "name": "Ulta Beauty",
-          "ticker": "ULTA",
-          "weight": "0.04",
-          "sector": "Consumer Discretionary",
-          "industry": "Other Specialty Retail"
-        },
-        {
-          "rank": 336,
+          "rank": 335,
           "name": "Expedia Group",
           "ticker": "EXPE",
           "weight": "0.04",
@@ -1960,7 +1952,15 @@
           "industry": "Hotels, Resorts & Cruise Lines"
         },
         {
-          "rank": 357,
+          "rank": 342,
+          "name": "Ulta Beauty",
+          "ticker": "ULTA",
+          "weight": "0.04",
+          "sector": "Consumer Discretionary",
+          "industry": "Other Specialty Retail"
+        },
+        {
+          "rank": 356,
           "name": "Tapestry, Inc.",
           "ticker": "TPR",
           "weight": "0.04",
@@ -1968,7 +1968,7 @@
           "industry": "Apparel, Accessories & Luxury Goods"
         },
         {
-          "rank": 370,
+          "rank": 371,
           "name": "Williams-Sonoma, Inc.",
           "ticker": "WSM",
           "weight": "0.03",
@@ -1984,7 +1984,7 @@
           "industry": "Household Appliances"
         },
         {
-          "rank": 374,
+          "rank": 376,
           "name": "PulteGroup",
           "ticker": "PHM",
           "weight": "0.03",
@@ -1992,7 +1992,7 @@
           "industry": "Homebuilding"
         },
         {
-          "rank": 396,
+          "rank": 399,
           "name": "Best Buy",
           "ticker": "BBY",
           "weight": "0.03",
@@ -2000,7 +2000,7 @@
           "industry": "Computer & Electronics Retail"
         },
         {
-          "rank": 401,
+          "rank": 402,
           "name": "Tractor Supply",
           "ticker": "TSCO",
           "weight": "0.03",
@@ -2016,7 +2016,7 @@
           "industry": "Distributors"
         },
         {
-          "rank": 428,
+          "rank": 436,
           "name": "Hasbro",
           "ticker": "HAS",
           "weight": "0.02",
@@ -2024,7 +2024,7 @@
           "industry": "Leisure Products"
         },
         {
-          "rank": 437,
+          "rank": 441,
           "name": "Ralph Lauren Corporation",
           "ticker": "RL",
           "weight": "0.02",
@@ -2032,15 +2032,15 @@
           "industry": "Apparel, Accessories & Luxury Goods"
         },
         {
-          "rank": 462,
-          "name": "Lennar",
-          "ticker": "LEN",
+          "rank": 464,
+          "name": "NVR, Inc.",
+          "ticker": "NVR",
           "weight": "0.02",
           "sector": "Consumer Discretionary",
           "industry": "Homebuilding"
         },
         {
-          "rank": 463,
+          "rank": 465,
           "name": "Domino's",
           "ticker": "DPZ",
           "weight": "0.02",
@@ -2048,9 +2048,9 @@
           "industry": "Restaurants"
         },
         {
-          "rank": 464,
-          "name": "NVR, Inc.",
-          "ticker": "NVR",
+          "rank": 467,
+          "name": "Lennar",
+          "ticker": "LEN",
           "weight": "0.02",
           "sector": "Consumer Discretionary",
           "industry": "Homebuilding"
@@ -2064,7 +2064,7 @@
           "industry": "Footwear"
         },
         {
-          "rank": 487,
+          "rank": 488,
           "name": "Lululemon Athletica",
           "ticker": "LULU",
           "weight": "0.01",
@@ -2073,19 +2073,19 @@
         },
         {
           "rank": 489,
-          "name": "Norwegian Cruise Line Holdings",
-          "ticker": "NCLH",
-          "weight": "0.01",
-          "sector": "Consumer Discretionary",
-          "industry": "Hotels, Resorts & Cruise Lines"
-        },
-        {
-          "rank": 490,
           "name": "Las Vegas Sands",
           "ticker": "LVS",
           "weight": "0.01",
           "sector": "Consumer Discretionary",
           "industry": "Casinos & Gaming"
+        },
+        {
+          "rank": 490,
+          "name": "Norwegian Cruise Line Holdings",
+          "ticker": "NCLH",
+          "weight": "0.01",
+          "sector": "Consumer Discretionary",
+          "industry": "Hotels, Resorts & Cruise Lines"
         },
         {
           "rank": 494,
@@ -2115,13 +2115,13 @@
     },
     {
       "sector": "Communication Services",
-      "total_percent": "9.43",
+      "total_percent": "9.55",
       "companies": [
         {
           "rank": 6,
           "name": "Alphabet Inc. (Class A)",
           "ticker": "GOOGL",
-          "weight": "2.64",
+          "weight": "2.70",
           "sector": "Communication Services",
           "industry": "Interactive Media & Services"
         },
@@ -2129,7 +2129,7 @@
           "rank": 7,
           "name": "Meta Platforms",
           "ticker": "META",
-          "weight": "2.51",
+          "weight": "2.53",
           "sector": "Communication Services",
           "industry": "Interactive Media & Services"
         },
@@ -2137,15 +2137,15 @@
           "rank": 8,
           "name": "Alphabet Inc. (Class C)",
           "ticker": "GOOG",
-          "weight": "2.13",
+          "weight": "2.17",
           "sector": "Communication Services",
           "industry": "Interactive Media & Services"
         },
         {
-          "rank": 43,
+          "rank": 41,
           "name": "Netflix",
           "ticker": "NFLX",
-          "weight": "0.40",
+          "weight": "0.41",
           "sector": "Communication Services",
           "industry": "Movies & Entertainment"
         },
@@ -2153,7 +2153,7 @@
           "rank": 50,
           "name": "Walt Disney Company (The)",
           "ticker": "DIS",
-          "weight": "0.35",
+          "weight": "0.36",
           "sector": "Communication Services",
           "industry": "Movies & Entertainment"
         },
@@ -2166,7 +2166,7 @@
           "industry": "Integrated Telecommunication Services"
         },
         {
-          "rank": 66,
+          "rank": 67,
           "name": "AT&T",
           "ticker": "T",
           "weight": "0.25",
@@ -2174,7 +2174,7 @@
           "industry": "Integrated Telecommunication Services"
         },
         {
-          "rank": 81,
+          "rank": 80,
           "name": "AppLovin",
           "ticker": "APP",
           "weight": "0.21",
@@ -2182,7 +2182,7 @@
           "industry": "Advertising"
         },
         {
-          "rank": 121,
+          "rank": 122,
           "name": "Comcast",
           "ticker": "CMCSA",
           "weight": "0.15",
@@ -2190,7 +2190,7 @@
           "industry": "Cable & Satellite"
         },
         {
-          "rank": 146,
+          "rank": 142,
           "name": "T-Mobile US",
           "ticker": "TMUS",
           "weight": "0.13",
@@ -2198,7 +2198,7 @@
           "industry": "Wireless Telecommunication Services"
         },
         {
-          "rank": 275,
+          "rank": 278,
           "name": "Take-Two Interactive",
           "ticker": "TTWO",
           "weight": "0.06",
@@ -2206,7 +2206,7 @@
           "industry": "Interactive Home Entertainment"
         },
         {
-          "rank": 308,
+          "rank": 307,
           "name": "Live Nation Entertainment",
           "ticker": "LYV",
           "weight": "0.05",
@@ -2214,7 +2214,7 @@
           "industry": "Movies & Entertainment"
         },
         {
-          "rank": 358,
+          "rank": 351,
           "name": "Fox Corporation (Class A)",
           "ticker": "FOXA",
           "weight": "0.04",
@@ -2230,7 +2230,7 @@
           "industry": "Advertising"
         },
         {
-          "rank": 372,
+          "rank": 382,
           "name": "Charter Communications",
           "ticker": "CHTR",
           "weight": "0.03",
@@ -2238,7 +2238,7 @@
           "industry": "Cable & Satellite"
         },
         {
-          "rank": 427,
+          "rank": 416,
           "name": "Reddit",
           "ticker": "RDDT",
           "weight": "0.03",
@@ -2246,7 +2246,7 @@
           "industry": "Interactive Media & Services"
         },
         {
-          "rank": 441,
+          "rank": 440,
           "name": "EchoStar",
           "ticker": "ECHO",
           "weight": "0.02",
@@ -2254,7 +2254,7 @@
           "industry": "Wireless Telecommunication Services"
         },
         {
-          "rank": 457,
+          "rank": 454,
           "name": "TKO Group Holdings",
           "ticker": "TKO",
           "weight": "0.02",
@@ -2265,12 +2265,12 @@
           "rank": 486,
           "name": "News Corp (Class A)",
           "ticker": "NWSA",
-          "weight": "0.01",
+          "weight": "0.02",
           "sector": "Communication Services",
           "industry": "Publishing"
         },
         {
-          "rank": 492,
+          "rank": 491,
           "name": "Fox Corporation (Class B)",
           "ticker": "FOX",
           "weight": "0.01",
@@ -2297,26 +2297,26 @@
     },
     {
       "sector": "Industrials",
-      "total_percent": "8.33",
+      "total_percent": "8.35",
       "companies": [
         {
-          "rank": 28,
+          "rank": 27,
           "name": "GE Aerospace",
           "ticker": "GE",
-          "weight": "0.56",
+          "weight": "0.57",
           "sector": "Industrials",
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 36,
+          "rank": 35,
           "name": "RTX Corporation",
           "ticker": "RTX",
-          "weight": "0.43",
+          "weight": "0.44",
           "sector": "Industrials",
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 40,
+          "rank": 38,
           "name": "Caterpillar Inc.",
           "ticker": "CAT",
           "weight": "0.42",
@@ -2340,7 +2340,7 @@
           "industry": "Rail Transportation"
         },
         {
-          "rank": 69,
+          "rank": 68,
           "name": "Deere & Company",
           "ticker": "DE",
           "weight": "0.25",
@@ -2348,7 +2348,7 @@
           "industry": "Agricultural & Farm Machinery"
         },
         {
-          "rank": 84,
+          "rank": 82,
           "name": "Eaton Corporation",
           "ticker": "ETN",
           "weight": "0.21",
@@ -2356,7 +2356,7 @@
           "industry": "Electrical Components & Equipment"
         },
         {
-          "rank": 87,
+          "rank": 86,
           "name": "Boeing",
           "ticker": "BA",
           "weight": "0.20",
@@ -2364,28 +2364,28 @@
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 89,
-          "name": "Automatic Data Processing",
-          "ticker": "ADP",
-          "weight": "0.20",
-          "sector": "Industrials",
-          "industry": "Human Resource & Employment Services"
-        },
-        {
-          "rank": 93,
+          "rank": 88,
           "name": "Lockheed Martin",
           "ticker": "LMT",
-          "weight": "0.19",
+          "weight": "0.20",
           "sector": "Industrials",
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 94,
+          "rank": 90,
           "name": "Uber",
           "ticker": "UBER",
           "weight": "0.19",
           "sector": "Industrials",
           "industry": "Passenger Ground Transportation"
+        },
+        {
+          "rank": 93,
+          "name": "Automatic Data Processing",
+          "ticker": "ADP",
+          "weight": "0.19",
+          "sector": "Industrials",
+          "industry": "Human Resource & Employment Services"
         },
         {
           "rank": 96,
@@ -2404,15 +2404,7 @@
           "industry": "Construction & Engineering"
         },
         {
-          "rank": 118,
-          "name": "3M",
-          "ticker": "MMM",
-          "weight": "0.15",
-          "sector": "Industrials",
-          "industry": "Industrial Conglomerates"
-        },
-        {
-          "rank": 119,
+          "rank": 116,
           "name": "Howmet Aerospace",
           "ticker": "HWM",
           "weight": "0.15",
@@ -2420,7 +2412,15 @@
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 122,
+          "rank": 119,
+          "name": "3M",
+          "ticker": "MMM",
+          "weight": "0.15",
+          "sector": "Industrials",
+          "industry": "Industrial Conglomerates"
+        },
+        {
+          "rank": 120,
           "name": "General Dynamics",
           "ticker": "GD",
           "weight": "0.15",
@@ -2436,7 +2436,7 @@
           "industry": "Electrical Components & Equipment"
         },
         {
-          "rank": 131,
+          "rank": 130,
           "name": "CSX Corporation",
           "ticker": "CSX",
           "weight": "0.14",
@@ -2452,7 +2452,7 @@
           "industry": "Environmental & Facilities Services"
         },
         {
-          "rank": 134,
+          "rank": 135,
           "name": "Trane Technologies",
           "ticker": "TT",
           "weight": "0.14",
@@ -2463,7 +2463,7 @@
           "rank": 136,
           "name": "Johnson Controls",
           "ticker": "JCI",
-          "weight": "0.14",
+          "weight": "0.13",
           "sector": "Industrials",
           "industry": "Building Products"
         },
@@ -2476,7 +2476,7 @@
           "industry": "Air Freight & Logistics"
         },
         {
-          "rank": 151,
+          "rank": 153,
           "name": "Cintas",
           "ticker": "CTAS",
           "weight": "0.12",
@@ -2484,7 +2484,7 @@
           "industry": "Diversified Support Services"
         },
         {
-          "rank": 156,
+          "rank": 154,
           "name": "Northrop Grumman",
           "ticker": "NOC",
           "weight": "0.12",
@@ -2492,7 +2492,7 @@
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 158,
+          "rank": 156,
           "name": "Vertiv",
           "ticker": "VRT",
           "weight": "0.12",
@@ -2503,12 +2503,12 @@
           "rank": 161,
           "name": "Honeywell Technologies",
           "ticker": "HON",
-          "weight": "0.11",
+          "weight": "0.12",
           "sector": "Industrials",
           "industry": "Industrial Conglomerates"
         },
         {
-          "rank": 165,
+          "rank": 163,
           "name": "Norfolk Southern",
           "ticker": "NSC",
           "weight": "0.11",
@@ -2516,7 +2516,7 @@
           "industry": "Rail Transportation"
         },
         {
-          "rank": 166,
+          "rank": 165,
           "name": "Illinois Tool Works",
           "ticker": "ITW",
           "weight": "0.11",
@@ -2532,7 +2532,7 @@
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 172,
+          "rank": 173,
           "name": "United Rentals",
           "ticker": "URI",
           "weight": "0.11",
@@ -2540,7 +2540,7 @@
           "industry": "Trading Companies & Distributors"
         },
         {
-          "rank": 178,
+          "rank": 180,
           "name": "FedEx",
           "ticker": "FDX",
           "weight": "0.10",
@@ -2548,7 +2548,7 @@
           "industry": "Air Freight & Logistics"
         },
         {
-          "rank": 190,
+          "rank": 194,
           "name": "Bloom Energy",
           "ticker": "BE",
           "weight": "0.10",
@@ -2556,7 +2556,7 @@
           "industry": "Electrical Components & Equipment"
         },
         {
-          "rank": 196,
+          "rank": 197,
           "name": "W. W. Grainger",
           "ticker": "GWW",
           "weight": "0.10",
@@ -2564,23 +2564,23 @@
           "industry": "Industrial Machinery & Supplies & Components"
         },
         {
-          "rank": 200,
-          "name": "Fastenal",
-          "ticker": "FAST",
-          "weight": "0.10",
-          "sector": "Industrials",
-          "industry": "Trading Companies & Distributors"
-        },
-        {
-          "rank": 201,
+          "rank": 199,
           "name": "Cummins",
           "ticker": "CMI",
-          "weight": "0.09",
+          "weight": "0.10",
           "sector": "Industrials",
           "industry": "Construction Machinery & Heavy Transportation Equipment"
         },
         {
-          "rank": 212,
+          "rank": 202,
+          "name": "Fastenal",
+          "ticker": "FAST",
+          "weight": "0.09",
+          "sector": "Industrials",
+          "industry": "Trading Companies & Distributors"
+        },
+        {
+          "rank": 211,
           "name": "Ametek",
           "ticker": "AME",
           "weight": "0.09",
@@ -2588,7 +2588,7 @@
           "industry": "Electrical Components & Equipment"
         },
         {
-          "rank": 213,
+          "rank": 214,
           "name": "Paccar",
           "ticker": "PCAR",
           "weight": "0.09",
@@ -2604,7 +2604,7 @@
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 225,
+          "rank": 220,
           "name": "L3Harris",
           "ticker": "LHX",
           "weight": "0.08",
@@ -2612,7 +2612,7 @@
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 226,
+          "rank": 227,
           "name": "Delta Air Lines",
           "ticker": "DAL",
           "weight": "0.08",
@@ -2620,7 +2620,7 @@
           "industry": "Passenger Airlines"
         },
         {
-          "rank": 229,
+          "rank": 234,
           "name": "Wabtec",
           "ticker": "WAB",
           "weight": "0.08",
@@ -2628,10 +2628,10 @@
           "industry": "Construction Machinery & Heavy Transportation Equipment"
         },
         {
-          "rank": 231,
+          "rank": 236,
           "name": "Republic Services",
           "ticker": "RSG",
-          "weight": "0.08",
+          "weight": "0.07",
           "sector": "Industrials",
           "industry": "Environmental & Facilities Services"
         },
@@ -2644,7 +2644,7 @@
           "industry": "Trading Companies & Distributors"
         },
         {
-          "rank": 252,
+          "rank": 251,
           "name": "Rockwell Automation",
           "ticker": "ROK",
           "weight": "0.07",
@@ -2660,7 +2660,7 @@
           "industry": "Construction & Engineering"
         },
         {
-          "rank": 260,
+          "rank": 259,
           "name": "Carrier Global",
           "ticker": "CARR",
           "weight": "0.06",
@@ -2676,23 +2676,23 @@
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 284,
-          "name": "Paychex",
-          "ticker": "PAYX",
-          "weight": "0.06",
-          "sector": "Industrials",
-          "industry": "Human Resource & Employment Services"
-        },
-        {
           "rank": 286,
           "name": "United Airlines Holdings",
           "ticker": "UAL",
-          "weight": "0.06",
+          "weight": "0.05",
           "sector": "Industrials",
           "industry": "Passenger Airlines"
         },
         {
-          "rank": 302,
+          "rank": 287,
+          "name": "Paychex",
+          "ticker": "PAYX",
+          "weight": "0.05",
+          "sector": "Industrials",
+          "industry": "Human Resource & Employment Services"
+        },
+        {
+          "rank": 303,
           "name": "Old Dominion",
           "ticker": "ODFL",
           "weight": "0.05",
@@ -2700,7 +2700,7 @@
           "industry": "Cargo Ground Transportation"
         },
         {
-          "rank": 310,
+          "rank": 308,
           "name": "Emcor",
           "ticker": "EME",
           "weight": "0.05",
@@ -2708,7 +2708,7 @@
           "industry": "Construction & Engineering"
         },
         {
-          "rank": 319,
+          "rank": 316,
           "name": "Ingersoll Rand",
           "ticker": "IR",
           "weight": "0.05",
@@ -2716,7 +2716,7 @@
           "industry": "Industrial Machinery & Supplies & Components"
         },
         {
-          "rank": 321,
+          "rank": 319,
           "name": "Veralto",
           "ticker": "VLTO",
           "weight": "0.04",
@@ -2724,12 +2724,20 @@
           "industry": "Environmental & Facilities Services"
         },
         {
-          "rank": 327,
+          "rank": 320,
           "name": "Copart",
           "ticker": "CPRT",
           "weight": "0.04",
           "sector": "Industrials",
           "industry": "Diversified Support Services"
+        },
+        {
+          "rank": 336,
+          "name": "Otis Worldwide",
+          "ticker": "OTIS",
+          "weight": "0.04",
+          "sector": "Industrials",
+          "industry": "Industrial Machinery & Supplies & Components"
         },
         {
           "rank": 337,
@@ -2740,17 +2748,9 @@
           "industry": "Research & Consulting Services"
         },
         {
-          "rank": 339,
+          "rank": 341,
           "name": "Dover Corporation",
           "ticker": "DOV",
-          "weight": "0.04",
-          "sector": "Industrials",
-          "industry": "Industrial Machinery & Supplies & Components"
-        },
-        {
-          "rank": 344,
-          "name": "Otis Worldwide",
-          "ticker": "OTIS",
           "weight": "0.04",
           "sector": "Industrials",
           "industry": "Industrial Machinery & Supplies & Components"
@@ -2764,7 +2764,7 @@
           "industry": "Air Freight & Logistics"
         },
         {
-          "rank": 362,
+          "rank": 361,
           "name": "Hubbell Incorporated",
           "ticker": "HUBB",
           "weight": "0.04",
@@ -2788,7 +2788,7 @@
           "industry": "Data Processing & Outsourced Services"
         },
         {
-          "rank": 377,
+          "rank": 375,
           "name": "Southwest Airlines",
           "ticker": "LUV",
           "weight": "0.03",
@@ -2796,7 +2796,7 @@
           "industry": "Passenger Airlines"
         },
         {
-          "rank": 380,
+          "rank": 384,
           "name": "DuPont",
           "ticker": "DD",
           "weight": "0.03",
@@ -2804,7 +2804,7 @@
           "industry": "Industrial Conglomerates"
         },
         {
-          "rank": 390,
+          "rank": 388,
           "name": "Equifax",
           "ticker": "EFX",
           "weight": "0.03",
@@ -2820,7 +2820,7 @@
           "industry": "Industrial Machinery & Supplies & Components"
         },
         {
-          "rank": 404,
+          "rank": 403,
           "name": "Snap-on",
           "ticker": "SNA",
           "weight": "0.03",
@@ -2828,7 +2828,7 @@
           "industry": "Industrial Machinery & Supplies & Components"
         },
         {
-          "rank": 408,
+          "rank": 407,
           "name": "Nordson Corporation",
           "ticker": "NDSN",
           "weight": "0.03",
@@ -2837,14 +2837,6 @@
         },
         {
           "rank": 410,
-          "name": "Jacobs Solutions",
-          "ticker": "J",
-          "weight": "0.03",
-          "sector": "Industrials",
-          "industry": "Construction & Engineering"
-        },
-        {
-          "rank": 411,
           "name": "IDEX Corporation",
           "ticker": "IEX",
           "weight": "0.03",
@@ -2852,7 +2844,15 @@
           "industry": "Industrial Machinery & Supplies & Components"
         },
         {
-          "rank": 412,
+          "rank": 411,
+          "name": "Jacobs Solutions",
+          "ticker": "J",
+          "weight": "0.03",
+          "sector": "Industrials",
+          "industry": "Construction & Engineering"
+        },
+        {
+          "rank": 413,
           "name": "Leidos",
           "ticker": "LDOS",
           "weight": "0.03",
@@ -2860,7 +2860,7 @@
           "industry": "Diversified Support Services"
         },
         {
-          "rank": 414,
+          "rank": 415,
           "name": "C.H. Robinson",
           "ticker": "CHRW",
           "weight": "0.03",
@@ -2868,7 +2868,7 @@
           "industry": "Air Freight & Logistics"
         },
         {
-          "rank": 419,
+          "rank": 421,
           "name": "J.B. Hunt",
           "ticker": "JBHT",
           "weight": "0.03",
@@ -2884,7 +2884,7 @@
           "industry": "Building Products"
         },
         {
-          "rank": 435,
+          "rank": 434,
           "name": "Masco",
           "ticker": "MAS",
           "weight": "0.02",
@@ -2892,7 +2892,7 @@
           "industry": "Building Products"
         },
         {
-          "rank": 436,
+          "rank": 435,
           "name": "Stanley Black & Decker",
           "ticker": "SWK",
           "weight": "0.02",
@@ -2900,7 +2900,7 @@
           "industry": "Industrial Machinery & Supplies & Components"
         },
         {
-          "rank": 439,
+          "rank": 438,
           "name": "FedEx Freight",
           "ticker": "FDXF",
           "weight": "0.02",
@@ -2908,15 +2908,7 @@
           "industry": "Cargo Ground Transportation"
         },
         {
-          "rank": 443,
-          "name": "Generac",
-          "ticker": "GNRC",
-          "weight": "0.02",
-          "sector": "Industrials",
-          "industry": "Heavy Electrical Equipment"
-        },
-        {
-          "rank": 451,
+          "rank": 446,
           "name": "Textron",
           "ticker": "TXT",
           "weight": "0.02",
@@ -2924,7 +2916,15 @@
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 466,
+          "rank": 449,
+          "name": "Generac",
+          "ticker": "GNRC",
+          "weight": "0.02",
+          "sector": "Industrials",
+          "industry": "Heavy Electrical Equipment"
+        },
+        {
+          "rank": 460,
           "name": "Huntington Ingalls Industries",
           "ticker": "HII",
           "weight": "0.02",
@@ -2932,7 +2932,7 @@
           "industry": "Aerospace & Defense"
         },
         {
-          "rank": 471,
+          "rank": 470,
           "name": "Rollins, Inc.",
           "ticker": "ROL",
           "weight": "0.02",
@@ -2940,7 +2940,7 @@
           "industry": "Environmental & Facilities Services"
         },
         {
-          "rank": 473,
+          "rank": 472,
           "name": "Lennox International",
           "ticker": "LII",
           "weight": "0.02",
@@ -2967,13 +2967,13 @@
     },
     {
       "sector": "Consumer Staples",
-      "total_percent": "5.13",
+      "total_percent": "5.05",
       "companies": [
         {
           "rank": 18,
           "name": "Walmart",
           "ticker": "WMT",
-          "weight": "0.86",
+          "weight": "0.85",
           "sector": "Consumer Staples",
           "industry": "Consumer Staples Merchandise Retail"
         },
@@ -2981,20 +2981,20 @@
           "rank": 23,
           "name": "Costco",
           "ticker": "COST",
-          "weight": "0.73",
+          "weight": "0.72",
           "sector": "Consumer Staples",
           "industry": "Consumer Staples Merchandise Retail"
         },
         {
-          "rank": 24,
+          "rank": 26,
           "name": "Procter & Gamble",
           "ticker": "PG",
-          "weight": "0.64",
+          "weight": "0.63",
           "sector": "Consumer Staples",
           "industry": "Personal Care Products"
         },
         {
-          "rank": 27,
+          "rank": 28,
           "name": "Coca-Cola Company (The)",
           "ticker": "KO",
           "weight": "0.57",
@@ -3005,20 +3005,20 @@
           "rank": 34,
           "name": "Philip Morris International",
           "ticker": "PM",
-          "weight": "0.45",
+          "weight": "0.44",
           "sector": "Consumer Staples",
           "industry": "Tobacco"
         },
         {
-          "rank": 58,
+          "rank": 59,
           "name": "PepsiCo",
           "ticker": "PEP",
-          "weight": "0.30",
+          "weight": "0.29",
           "sector": "Consumer Staples",
           "industry": "Soft Drinks & Non-alcoholic Beverages"
         },
         {
-          "rank": 86,
+          "rank": 87,
           "name": "Altria",
           "ticker": "MO",
           "weight": "0.20",
@@ -3026,7 +3026,7 @@
           "industry": "Tobacco"
         },
         {
-          "rank": 143,
+          "rank": 144,
           "name": "Mondelez International",
           "ticker": "MDLZ",
           "weight": "0.13",
@@ -3034,15 +3034,7 @@
           "industry": "Packaged Foods & Meats"
         },
         {
-          "rank": 153,
-          "name": "Target Corporation",
-          "ticker": "TGT",
-          "weight": "0.12",
-          "sector": "Consumer Staples",
-          "industry": "Consumer Staples Merchandise Retail"
-        },
-        {
-          "rank": 154,
+          "rank": 155,
           "name": "Colgate-Palmolive",
           "ticker": "CL",
           "weight": "0.12",
@@ -3050,12 +3042,12 @@
           "industry": "Household Products"
         },
         {
-          "rank": 188,
-          "name": "Monster Beverage",
-          "ticker": "MNST",
-          "weight": "0.10",
+          "rank": 162,
+          "name": "Target Corporation",
+          "ticker": "TGT",
+          "weight": "0.11",
           "sector": "Consumer Staples",
-          "industry": "Soft Drinks & Non-alcoholic Beverages"
+          "industry": "Consumer Staples Merchandise Retail"
         },
         {
           "rank": 189,
@@ -3066,15 +3058,23 @@
           "industry": "Household Products"
         },
         {
-          "rank": 232,
-          "name": "Keurig Dr Pepper",
-          "ticker": "KDP",
-          "weight": "0.08",
+          "rank": 195,
+          "name": "Monster Beverage",
+          "ticker": "MNST",
+          "weight": "0.10",
           "sector": "Consumer Staples",
           "industry": "Soft Drinks & Non-alcoholic Beverages"
         },
         {
-          "rank": 246,
+          "rank": 238,
+          "name": "Keurig Dr Pepper",
+          "ticker": "KDP",
+          "weight": "0.07",
+          "sector": "Consumer Staples",
+          "industry": "Soft Drinks & Non-alcoholic Beverages"
+        },
+        {
+          "rank": 245,
           "name": "Vylor",
           "ticker": "VYLR",
           "weight": "0.07",
@@ -3082,7 +3082,7 @@
           "industry": "Agricultural Products & Services"
         },
         {
-          "rank": 265,
+          "rank": 271,
           "name": "Sysco",
           "ticker": "SYY",
           "weight": "0.06",
@@ -3090,7 +3090,7 @@
           "industry": "Food Distributors"
         },
         {
-          "rank": 272,
+          "rank": 277,
           "name": "Kroger",
           "ticker": "KR",
           "weight": "0.06",
@@ -3098,7 +3098,7 @@
           "industry": "Food Retail"
         },
         {
-          "rank": 303,
+          "rank": 306,
           "name": "Dollar General",
           "ticker": "DG",
           "weight": "0.05",
@@ -3114,31 +3114,23 @@
           "industry": "Agricultural Products & Services"
         },
         {
-          "rank": 317,
+          "rank": 322,
           "name": "Casey's",
           "ticker": "CASY",
-          "weight": "0.05",
+          "weight": "0.04",
           "sector": "Consumer Staples",
           "industry": "Food Retail"
         },
         {
-          "rank": 320,
+          "rank": 329,
           "name": "Dollar Tree",
           "ticker": "DLTR",
-          "weight": "0.05",
+          "weight": "0.04",
           "sector": "Consumer Staples",
           "industry": "Consumer Staples Merchandise Retail"
         },
         {
-          "rank": 335,
-          "name": "Estée Lauder Companies (The)",
-          "ticker": "EL",
-          "weight": "0.04",
-          "sector": "Consumer Staples",
-          "industry": "Personal Care Products"
-        },
-        {
-          "rank": 345,
+          "rank": 343,
           "name": "Church & Dwight",
           "ticker": "CHD",
           "weight": "0.04",
@@ -3146,7 +3138,15 @@
           "industry": "Household Products"
         },
         {
-          "rank": 352,
+          "rank": 347,
+          "name": "Estée Lauder Companies (The)",
+          "ticker": "EL",
+          "weight": "0.04",
+          "sector": "Consumer Staples",
+          "industry": "Personal Care Products"
+        },
+        {
+          "rank": 354,
           "name": "Hershey Company (The)",
           "ticker": "HSY",
           "weight": "0.04",
@@ -3154,20 +3154,20 @@
           "industry": "Packaged Foods & Meats"
         },
         {
-          "rank": 381,
-          "name": "Constellation Brands",
-          "ticker": "STZ",
-          "weight": "0.03",
-          "sector": "Consumer Staples",
-          "industry": "Distillers & Vintners"
-        },
-        {
-          "rank": 382,
+          "rank": 379,
           "name": "Kraft Heinz",
           "ticker": "KHC",
           "weight": "0.03",
           "sector": "Consumer Staples",
           "industry": "Packaged Foods & Meats"
+        },
+        {
+          "rank": 387,
+          "name": "Constellation Brands",
+          "ticker": "STZ",
+          "weight": "0.03",
+          "sector": "Consumer Staples",
+          "industry": "Distillers & Vintners"
         },
         {
           "rank": 405,
@@ -3178,7 +3178,7 @@
           "industry": "Packaged Foods & Meats"
         },
         {
-          "rank": 424,
+          "rank": 427,
           "name": "General Mills",
           "ticker": "GIS",
           "weight": "0.03",
@@ -3186,7 +3186,7 @@
           "industry": "Packaged Foods & Meats"
         },
         {
-          "rank": 444,
+          "rank": 443,
           "name": "Bunge Global",
           "ticker": "BG",
           "weight": "0.02",
@@ -3194,7 +3194,7 @@
           "industry": "Agricultural Products & Services"
         },
         {
-          "rank": 450,
+          "rank": 452,
           "name": "J.M. Smucker Company (The)",
           "ticker": "SJM",
           "weight": "0.02",
@@ -3202,7 +3202,7 @@
           "industry": "Packaged Foods & Meats"
         },
         {
-          "rank": 453,
+          "rank": 459,
           "name": "Clorox",
           "ticker": "CLX",
           "weight": "0.02",
@@ -3210,7 +3210,7 @@
           "industry": "Household Products"
         },
         {
-          "rank": 468,
+          "rank": 469,
           "name": "McCormick & Company",
           "ticker": "MKC",
           "weight": "0.02",
@@ -3237,7 +3237,7 @@
     },
     {
       "sector": "Energy",
-      "total_percent": "3.52",
+      "total_percent": "3.55",
       "companies": [
         {
           "rank": 16,
@@ -3248,7 +3248,7 @@
           "industry": "Integrated Oil & Gas"
         },
         {
-          "rank": 26,
+          "rank": 25,
           "name": "Chevron Corporation",
           "ticker": "CVX",
           "weight": "0.63",
@@ -3256,10 +3256,10 @@
           "industry": "Integrated Oil & Gas"
         },
         {
-          "rank": 72,
+          "rank": 70,
           "name": "ConocoPhillips",
           "ticker": "COP",
-          "weight": "0.24",
+          "weight": "0.25",
           "sector": "Energy",
           "industry": "Oil & Gas Exploration & Production"
         },
@@ -3272,7 +3272,7 @@
           "industry": "Oil & Gas Refining & Marketing"
         },
         {
-          "rank": 115,
+          "rank": 114,
           "name": "Marathon Petroleum",
           "ticker": "MPC",
           "weight": "0.16",
@@ -3280,7 +3280,7 @@
           "industry": "Oil & Gas Refining & Marketing"
         },
         {
-          "rank": 117,
+          "rank": 118,
           "name": "Phillips 66",
           "ticker": "PSX",
           "weight": "0.15",
@@ -3288,15 +3288,15 @@
           "industry": "Oil & Gas Refining & Marketing"
         },
         {
-          "rank": 127,
+          "rank": 126,
           "name": "Williams Companies",
           "ticker": "WMB",
-          "weight": "0.14",
+          "weight": "0.15",
           "sector": "Energy",
           "industry": "Oil & Gas Storage & Transportation"
         },
         {
-          "rank": 159,
+          "rank": 158,
           "name": "EOG Resources",
           "ticker": "EOG",
           "weight": "0.12",
@@ -3304,7 +3304,7 @@
           "industry": "Oil & Gas Exploration & Production"
         },
         {
-          "rank": 177,
+          "rank": 176,
           "name": "Schlumberger",
           "ticker": "SLB",
           "weight": "0.11",
@@ -3320,7 +3320,7 @@
           "industry": "Oil & Gas Storage & Transportation"
         },
         {
-          "rank": 185,
+          "rank": 182,
           "name": "Kinder Morgan",
           "ticker": "KMI",
           "weight": "0.10",
@@ -3328,7 +3328,7 @@
           "industry": "Oil & Gas Storage & Transportation"
         },
         {
-          "rank": 192,
+          "rank": 186,
           "name": "CHENIERE ENERGY",
           "ticker": "LNG",
           "weight": "0.10",
@@ -3336,7 +3336,7 @@
           "industry": ""
         },
         {
-          "rank": 209,
+          "rank": 206,
           "name": "Oneok",
           "ticker": "OKE",
           "weight": "0.09",
@@ -3344,23 +3344,23 @@
           "industry": "Oil & Gas Storage & Transportation"
         },
         {
-          "rank": 235,
-          "name": "Baker Hughes",
-          "ticker": "BKR",
-          "weight": "0.07",
-          "sector": "Energy",
-          "industry": "Oil & Gas Equipment & Services"
-        },
-        {
-          "rank": 236,
+          "rank": 228,
           "name": "Devon Energy",
           "ticker": "DVN",
-          "weight": "0.07",
+          "weight": "0.08",
           "sector": "Energy",
           "industry": "Oil & Gas Exploration & Production"
         },
         {
-          "rank": 278,
+          "rank": 232,
+          "name": "Baker Hughes",
+          "ticker": "BKR",
+          "weight": "0.08",
+          "sector": "Energy",
+          "industry": "Oil & Gas Equipment & Services"
+        },
+        {
+          "rank": 276,
           "name": "Occidental Petroleum",
           "ticker": "OXY",
           "weight": "0.06",
@@ -3368,7 +3368,7 @@
           "industry": "Oil & Gas Exploration & Production"
         },
         {
-          "rank": 287,
+          "rank": 285,
           "name": "Diamondback Energy",
           "ticker": "FANG",
           "weight": "0.06",
@@ -3376,7 +3376,7 @@
           "industry": "Oil & Gas Exploration & Production"
         },
         {
-          "rank": 314,
+          "rank": 317,
           "name": "EQT Corporation",
           "ticker": "EQT",
           "weight": "0.05",
@@ -3384,7 +3384,7 @@
           "industry": "Oil & Gas Exploration & Production"
         },
         {
-          "rank": 354,
+          "rank": 352,
           "name": "Halliburton",
           "ticker": "HAL",
           "weight": "0.04",
@@ -3392,7 +3392,7 @@
           "industry": "Oil & Gas Equipment & Services"
         },
         {
-          "rank": 393,
+          "rank": 395,
           "name": "Expand Energy",
           "ticker": "EXE",
           "weight": "0.03",
@@ -3400,7 +3400,7 @@
           "industry": "Oil & Gas Exploration & Production"
         },
         {
-          "rank": 423,
+          "rank": 424,
           "name": "Texas Pacific Land Corporation",
           "ticker": "TPL",
           "weight": "0.03",
@@ -3408,7 +3408,7 @@
           "industry": "Oil & Gas Exploration & Production"
         },
         {
-          "rank": 448,
+          "rank": 445,
           "name": "APA Corporation",
           "ticker": "APA",
           "weight": "0.02",
@@ -3438,15 +3438,15 @@
           "industry": "Electric Utilities"
         },
         {
-          "rank": 116,
+          "rank": 117,
           "name": "Duke Energy",
           "ticker": "DUK",
-          "weight": "0.16",
+          "weight": "0.15",
           "sector": "Utilities",
           "industry": "Electric Utilities"
         },
         {
-          "rank": 128,
+          "rank": 127,
           "name": "Constellation Energy",
           "ticker": "CEG",
           "weight": "0.14",
@@ -3454,7 +3454,7 @@
           "industry": "Electric Utilities"
         },
         {
-          "rank": 174,
+          "rank": 175,
           "name": "American Electric Power",
           "ticker": "AEP",
           "weight": "0.11",
@@ -3486,7 +3486,7 @@
           "industry": "Multi-Utilities"
         },
         {
-          "rank": 223,
+          "rank": 224,
           "name": "Entergy",
           "ticker": "ETR",
           "weight": "0.08",
@@ -3494,17 +3494,17 @@
           "industry": "Electric Utilities"
         },
         {
-          "rank": 245,
-          "name": "Exelon",
-          "ticker": "EXC",
+          "rank": 235,
+          "name": "Vistra Corp.",
+          "ticker": "VST",
           "weight": "0.07",
           "sector": "Utilities",
           "industry": "Electric Utilities"
         },
         {
           "rank": 247,
-          "name": "Vistra Corp.",
-          "ticker": "VST",
+          "name": "Exelon",
+          "ticker": "EXC",
           "weight": "0.07",
           "sector": "Utilities",
           "industry": "Electric Utilities"
@@ -3518,7 +3518,7 @@
           "industry": "Multi-Utilities"
         },
         {
-          "rank": 273,
+          "rank": 272,
           "name": "WEC Energy Group",
           "ticker": "WEC",
           "weight": "0.06",
@@ -3526,7 +3526,7 @@
           "industry": "Electric Utilities"
         },
         {
-          "rank": 277,
+          "rank": 279,
           "name": "Public Service Enterprise Group",
           "ticker": "PEG",
           "weight": "0.06",
@@ -3542,7 +3542,7 @@
           "industry": "Multi-Utilities"
         },
         {
-          "rank": 307,
+          "rank": 309,
           "name": "American Water Works",
           "ticker": "AWK",
           "weight": "0.05",
@@ -3550,7 +3550,7 @@
           "industry": "Water Utilities"
         },
         {
-          "rank": 312,
+          "rank": 311,
           "name": "Ameren",
           "ticker": "AEE",
           "weight": "0.05",
@@ -3574,7 +3574,7 @@
           "industry": "Gas Utilities"
         },
         {
-          "rank": 338,
+          "rank": 339,
           "name": "CenterPoint Energy",
           "ticker": "CNP",
           "weight": "0.04",
@@ -3582,7 +3582,7 @@
           "industry": "Multi-Utilities"
         },
         {
-          "rank": 340,
+          "rank": 344,
           "name": "Eversource Energy",
           "ticker": "ES",
           "weight": "0.04",
@@ -3590,7 +3590,7 @@
           "industry": "Electric Utilities"
         },
         {
-          "rank": 351,
+          "rank": 353,
           "name": "PPL Corporation",
           "ticker": "PPL",
           "weight": "0.04",
@@ -3598,7 +3598,7 @@
           "industry": "Electric Utilities"
         },
         {
-          "rank": 353,
+          "rank": 355,
           "name": "Edison International",
           "ticker": "EIX",
           "weight": "0.04",
@@ -3614,7 +3614,7 @@
           "industry": "Electric Utilities"
         },
         {
-          "rank": 366,
+          "rank": 364,
           "name": "NRG Energy",
           "ticker": "NRG",
           "weight": "0.04",
@@ -3622,7 +3622,7 @@
           "industry": "Independent Power Producers & Energy Traders"
         },
         {
-          "rank": 369,
+          "rank": 370,
           "name": "CMS Energy",
           "ticker": "CMS",
           "weight": "0.03",
@@ -3630,7 +3630,7 @@
           "industry": "Multi-Utilities"
         },
         {
-          "rank": 379,
+          "rank": 377,
           "name": "NiSource",
           "ticker": "NI",
           "weight": "0.03",
@@ -3638,7 +3638,7 @@
           "industry": "Multi-Utilities"
         },
         {
-          "rank": 395,
+          "rank": 393,
           "name": "Evergy",
           "ticker": "EVRG",
           "weight": "0.03",
@@ -3646,7 +3646,7 @@
           "industry": "Electric Utilities"
         },
         {
-          "rank": 402,
+          "rank": 401,
           "name": "Alliant Energy",
           "ticker": "LNT",
           "weight": "0.03",
@@ -3654,7 +3654,7 @@
           "industry": "Electric Utilities"
         },
         {
-          "rank": 469,
+          "rank": 468,
           "name": "Pinnacle West Capital",
           "ticker": "PNW",
           "weight": "0.02",
@@ -3665,10 +3665,10 @@
     },
     {
       "sector": "Real Estate",
-      "total_percent": "1.91",
+      "total_percent": "1.90",
       "companies": [
         {
-          "rank": 59,
+          "rank": 58,
           "name": "Welltower",
           "ticker": "WELL",
           "weight": "0.30",
@@ -3676,7 +3676,7 @@
           "industry": "Health Care REITs"
         },
         {
-          "rank": 90,
+          "rank": 91,
           "name": "Prologis",
           "ticker": "PLD",
           "weight": "0.19",
@@ -3687,7 +3687,7 @@
           "rank": 105,
           "name": "Equinix",
           "ticker": "EQIX",
-          "weight": "0.17",
+          "weight": "0.16",
           "sector": "Real Estate",
           "industry": "Data Center REITs"
         },
@@ -3700,7 +3700,7 @@
           "industry": "Telecom Tower REITs"
         },
         {
-          "rank": 164,
+          "rank": 167,
           "name": "Simon Property Group",
           "ticker": "SPG",
           "weight": "0.11",
@@ -3708,7 +3708,7 @@
           "industry": "Retail REITs"
         },
         {
-          "rank": 194,
+          "rank": 196,
           "name": "Digital Realty",
           "ticker": "DLR",
           "weight": "0.10",
@@ -3716,7 +3716,7 @@
           "industry": "Data Center REITs"
         },
         {
-          "rank": 211,
+          "rank": 212,
           "name": "Realty Income",
           "ticker": "O",
           "weight": "0.09",
@@ -3724,7 +3724,7 @@
           "industry": "Retail REITs"
         },
         {
-          "rank": 214,
+          "rank": 216,
           "name": "Public Storage",
           "ticker": "PSA",
           "weight": "0.09",
@@ -3732,7 +3732,7 @@
           "industry": "Self-Storage REITs"
         },
         {
-          "rank": 228,
+          "rank": 231,
           "name": "Ventas",
           "ticker": "VTR",
           "weight": "0.08",
@@ -3740,12 +3740,20 @@
           "industry": "Health Care REITs"
         },
         {
-          "rank": 230,
+          "rank": 233,
           "name": "Vivmark Residential",
           "ticker": "VMRK",
           "weight": "0.08",
           "sector": "Real Estate",
           "industry": "Multi-Family Residential REITs"
+        },
+        {
+          "rank": 268,
+          "name": "CBRE Group",
+          "ticker": "CBRE",
+          "weight": "0.06",
+          "sector": "Real Estate",
+          "industry": "Real Estate Services"
         },
         {
           "rank": 269,
@@ -3756,15 +3764,7 @@
           "industry": "Telecom Tower REITs"
         },
         {
-          "rank": 271,
-          "name": "CBRE Group",
-          "ticker": "CBRE",
-          "weight": "0.06",
-          "sector": "Real Estate",
-          "industry": "Real Estate Services"
-        },
-        {
-          "rank": 289,
+          "rank": 291,
           "name": "Iron Mountain",
           "ticker": "IRM",
           "weight": "0.05",
@@ -3772,7 +3772,7 @@
           "industry": "Other Specialized REITs"
         },
         {
-          "rank": 295,
+          "rank": 296,
           "name": "Extra Space Storage",
           "ticker": "EXR",
           "weight": "0.05",
@@ -3780,7 +3780,7 @@
           "industry": "Self-Storage REITs"
         },
         {
-          "rank": 347,
+          "rank": 346,
           "name": "Vici Properties",
           "ticker": "VICI",
           "weight": "0.04",
@@ -3788,7 +3788,7 @@
           "industry": "Hotel & Resort REITs"
         },
         {
-          "rank": 388,
+          "rank": 389,
           "name": "SBA Communications",
           "ticker": "SBAC",
           "weight": "0.03",
@@ -3804,7 +3804,7 @@
           "industry": "Multi-Family Residential REITs"
         },
         {
-          "rank": 416,
+          "rank": 419,
           "name": "Host Hotels & Resorts",
           "ticker": "HST",
           "weight": "0.03",
@@ -3812,7 +3812,7 @@
           "industry": "Hotel & Resort REITs"
         },
         {
-          "rank": 417,
+          "rank": 422,
           "name": "Kimco Realty",
           "ticker": "KIM",
           "weight": "0.03",
@@ -3820,7 +3820,7 @@
           "industry": "Retail REITs"
         },
         {
-          "rank": 440,
+          "rank": 439,
           "name": "Invitation Homes",
           "ticker": "INVH",
           "weight": "0.02",
@@ -3836,15 +3836,7 @@
           "industry": "Health Care REITs"
         },
         {
-          "rank": 445,
-          "name": "Weyerhaeuser",
-          "ticker": "WY",
-          "weight": "0.02",
-          "sector": "Real Estate",
-          "industry": "Timber REITs"
-        },
-        {
-          "rank": 446,
+          "rank": 444,
           "name": "Mid-America Apartment Communities",
           "ticker": "MAA",
           "weight": "0.02",
@@ -3852,7 +3844,15 @@
           "industry": "Multi-Family Residential REITs"
         },
         {
-          "rank": 461,
+          "rank": 447,
+          "name": "Weyerhaeuser",
+          "ticker": "WY",
+          "weight": "0.02",
+          "sector": "Real Estate",
+          "industry": "Timber REITs"
+        },
+        {
+          "rank": 450,
           "name": "CoStar Group",
           "ticker": "CSGP",
           "weight": "0.02",
@@ -3860,7 +3860,7 @@
           "industry": "Real Estate Services"
         },
         {
-          "rank": 467,
+          "rank": 466,
           "name": "Regency Centers",
           "ticker": "REG",
           "weight": "0.02",
@@ -3868,7 +3868,7 @@
           "industry": "Retail REITs"
         },
         {
-          "rank": 475,
+          "rank": 474,
           "name": "UDR, Inc.",
           "ticker": "UDR",
           "weight": "0.02",
@@ -3884,7 +3884,7 @@
           "industry": "Office REITs"
         },
         {
-          "rank": 481,
+          "rank": 483,
           "name": "Camden Property Trust",
           "ticker": "CPT",
           "weight": "0.02",
@@ -3892,7 +3892,7 @@
           "industry": "Multi-Family Residential REITs"
         },
         {
-          "rank": 491,
+          "rank": 492,
           "name": "Federal Realty Investment Trust",
           "ticker": "FRT",
           "weight": "0.01",
@@ -3938,7 +3938,7 @@
           "industry": "Specialty Chemicals"
         },
         {
-          "rank": 160,
+          "rank": 159,
           "name": "Freeport-McMoRan",
           "ticker": "FCX",
           "weight": "0.12",
@@ -3946,7 +3946,7 @@
           "industry": "Copper"
         },
         {
-          "rank": 183,
+          "rank": 184,
           "name": "Air Products",
           "ticker": "APD",
           "weight": "0.10",
@@ -3954,15 +3954,15 @@
           "industry": "Industrial Gases"
         },
         {
-          "rank": 199,
+          "rank": 200,
           "name": "Nucor",
           "ticker": "NUE",
-          "weight": "0.10",
+          "weight": "0.09",
           "sector": "Materials",
           "industry": "Steel"
         },
         {
-          "rank": 206,
+          "rank": 204,
           "name": "CRH plc",
           "ticker": "CRH",
           "weight": "0.09",
@@ -3970,7 +3970,7 @@
           "industry": "Construction Materials"
         },
         {
-          "rank": 281,
+          "rank": 282,
           "name": "Vulcan Materials Company",
           "ticker": "VMC",
           "weight": "0.06",
@@ -3978,7 +3978,7 @@
           "industry": "Construction Materials"
         },
         {
-          "rank": 292,
+          "rank": 293,
           "name": "Martin Marietta Materials",
           "ticker": "MLM",
           "weight": "0.05",
@@ -4002,7 +4002,7 @@
           "industry": "Specialty Chemicals"
         },
         {
-          "rank": 383,
+          "rank": 380,
           "name": "Packaging Corporation of America",
           "ticker": "PKG",
           "weight": "0.03",
@@ -4010,7 +4010,7 @@
           "industry": "Paper & Plastic Packaging Products & Materials"
         },
         {
-          "rank": 386,
+          "rank": 383,
           "name": "Smurfit Westrock",
           "ticker": "SW",
           "weight": "0.03",
@@ -4018,12 +4018,20 @@
           "industry": "Paper & Plastic Packaging Products & Materials"
         },
         {
-          "rank": 387,
+          "rank": 386,
           "name": "International Flavors & Fragrances",
           "ticker": "IFF",
           "weight": "0.03",
           "sector": "Materials",
           "industry": "Specialty Chemicals"
+        },
+        {
+          "rank": 396,
+          "name": "Dow Inc.",
+          "ticker": "DOW",
+          "weight": "0.03",
+          "sector": "Materials",
+          "industry": "Commodity Chemicals"
         },
         {
           "rank": 397,
@@ -4034,14 +4042,6 @@
           "industry": "Paper & Plastic Packaging Products & Materials"
         },
         {
-          "rank": 398,
-          "name": "Dow Inc.",
-          "ticker": "DOW",
-          "weight": "0.03",
-          "sector": "Materials",
-          "industry": "Commodity Chemicals"
-        },
-        {
           "rank": 420,
           "name": "Ball Corporation",
           "ticker": "BALL",
@@ -4050,7 +4050,7 @@
           "industry": "Metal, Glass & Plastic Containers"
         },
         {
-          "rank": 425,
+          "rank": 423,
           "name": "CF Industries",
           "ticker": "CF",
           "weight": "0.03",
@@ -4066,7 +4066,7 @@
           "industry": "Paper & Plastic Packaging Products & Materials"
         },
         {
-          "rank": 454,
+          "rank": 455,
           "name": "Avery Dennison",
           "ticker": "AVY",
           "weight": "0.02",
@@ -4074,7 +4074,7 @@
           "industry": "Paper & Plastic Packaging Products & Materials"
         },
         {
-          "rank": 465,
+          "rank": 463,
           "name": "LyondellBasell",
           "ticker": "LYB",
           "weight": "0.02",
@@ -4082,7 +4082,7 @@
           "industry": "Specialty Chemicals"
         },
         {
-          "rank": 482,
+          "rank": 481,
           "name": "Albemarle Corporation",
           "ticker": "ALB",
           "weight": "0.02",
